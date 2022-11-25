@@ -1,0 +1,388 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Git on ELL&#39;s Blog</title>
+    <link>https://blog.elijahlopez.ca/tags/git/</link>
+    <description>ELL&#39;s Blog (Git)</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en</language>
+    <lastBuildDate>Mon, 21 Dec 2026 14:55:03 +0530</lastBuildDate>
+    
+    <atom:link href="https://blog.elijahlopez.ca/tags/git/index.xml" rel="self" type="application/rss+xml" />
+    
+    
+    <item>
+      <title>SWE Handbook Chapter 3 - Version Control System (Git)</title>
+      <link>https://blog.elijahlopez.ca/posts/software-engineering-handbook/chapter-3/</link>
+      <pubDate>Mon, 21 Dec 2026 14:55:03 +0530</pubDate>
+      
+      <guid>https://blog.elijahlopez.ca/posts/software-engineering-handbook/chapter-3/</guid>
+      <description>&lt;p&gt;Due to the rise and efficacy of AI-prompt programming, rather than keeping my software engineering handbook notes for myself, I will be publishing each chapter whenever I feel it is a relevant time to publish. Today happens to be that day for chapter 3 to be published.&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;You&amp;rsquo;ve learned how to program or have started using AI to program on your behalf. Now it&amp;rsquo;s time to learn how to archive, back up, and enable collaboration of your code that is currently sitting only on your machine.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Cursor f*ck up my 4 months of works&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;- &lt;a href=&#34;https://www.reddit.com/r/cursor/comments/1inoryp/cursor_fck_up_my_4_months_of_works/&#34;&gt;smartest vibecoder on r/cursor&lt;/a&gt; (Feb &lt;em&gt;2025&lt;/em&gt;)&lt;/p&gt;
+&lt;div&gt;
+    &lt;h2&gt;Table of Contents&lt;/h2&gt;
+    &lt;nav id=&#34;TableOfContents&#34;&gt;
+  &lt;ul&gt;
+    &lt;li&gt;&lt;a href=&#34;#purpose-of-a-version-control-system&#34;&gt;Purpose of a Version Control System&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href=&#34;#installing-git&#34;&gt;Installing Git&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href=&#34;#ssh-keys&#34;&gt;SSH Keys&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href=&#34;#git-operations&#34;&gt;Git Operations&lt;/a&gt;
+      &lt;ul&gt;
+        &lt;li&gt;&lt;a href=&#34;#problems-with-merging&#34;&gt;Problems with Merging&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href=&#34;#git-database&#34;&gt;Git Database&lt;/a&gt;&lt;/li&gt;
+      &lt;/ul&gt;
+    &lt;/li&gt;
+    &lt;li&gt;&lt;a href=&#34;#git-hooks&#34;&gt;Git Hooks&lt;/a&gt;
+      &lt;ul&gt;
+        &lt;li&gt;&lt;a href=&#34;#tutorial-enforce-code-quality-before-push-using-pre-commit-hooks&#34;&gt;Tutorial Enforce Code Quality Before Push Using Pre-Commit Hooks&lt;/a&gt;&lt;/li&gt;
+      &lt;/ul&gt;
+    &lt;/li&gt;
+    &lt;li&gt;&lt;a href=&#34;#advanced-git-tips&#34;&gt;Advanced Git Tips&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href=&#34;#lab-tutorial-workflow&#34;&gt;Lab Tutorial Workflow&lt;/a&gt;&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/nav&gt;
+&lt;/div&gt;
+
+&lt;h2 id=&#34;purpose-of-a-version-control-system&#34; &gt;Purpose of a Version Control System
+&lt;span&gt;
+    &lt;a href=&#34;#purpose-of-a-version-control-system&#34;&gt;
+        &lt;svg viewBox=&#34;0 0 28 23&#34; height=&#34;100%&#34; width=&#34;19&#34; xmlns=&#34;http://www.w3.org/2000/svg&#34;&gt;&lt;path d=&#34;M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71&#34; fill=&#34;none&#34; stroke-linecap=&#34;round&#34; stroke-miterlimit=&#34;10&#34; stroke-width=&#34;2&#34;/&gt;&lt;path d=&#34;M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71&#34; fill=&#34;none&#34; stroke-linecap=&#34;round&#34; stroke-miterlimit=&#34;10&#34; stroke-width=&#34;2&#34;/&gt;&lt;/svg&gt;
+    &lt;/a&gt;
+&lt;/span&gt;
+&lt;/h2&gt;&lt;ul&gt;
+&lt;li&gt;Archiving versions of source code&lt;/li&gt;
+&lt;li&gt;Maintaining historical information&lt;/li&gt;
+&lt;li&gt;Enable collaboration&lt;/li&gt;
+&lt;li&gt;Recovery&lt;/li&gt;
+&lt;li&gt;Conserve disk space since there is only one central point and VCS uses compression&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://git-scm.com/&#34;&gt;&lt;code&gt;git&lt;/code&gt;&lt;/a&gt; is a distributed version control system&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href=&#34;https://github.com/&#34;&gt;GitHub&lt;/a&gt; is a webapp to host git repositories and your software projects. GitHub is the defacto way to showcase software side projects you&amp;rsquo;ve worked on. An alternative for data-ownership and privacy-caring folks is &lt;a href=&#34;https://forgejo.org/&#34;&gt;Forgejo&lt;/a&gt; which is open-source and can be &lt;strong&gt;self-hosted&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;Fun fact: I got my first job because of code I published on GitHub&lt;/p&gt;
+&lt;h2 id=&#34;installing-git&#34; &gt;Installing Git
+&lt;span&gt;
+    &lt;a href=&#34;#installing-git&#34;&gt;
+        &lt;svg viewBox=&#34;0 0 28 23&#34; height=&#34;100%&#34; width=&#34;19&#34; xmlns=&#34;http://www.w3.org/2000/svg&#34;&gt;&lt;path d=&#34;M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71&#34; fill=&#34;none&#34; stroke-linecap=&#34;round&#34; stroke-miterlimit=&#34;10&#34; stroke-width=&#34;2&#34;/&gt;&lt;path d=&#34;M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71&#34; fill=&#34;none&#34; stroke-linecap=&#34;round&#34; stroke-miterlimit=&#34;10&#34; stroke-width=&#34;2&#34;/&gt;&lt;/svg&gt;
+    &lt;/a&gt;
+&lt;/span&gt;
+&lt;/h2&gt;&lt;p&gt;Install git using your package installer. On Windows,  you can use &lt;code&gt;winget search git -n 5&lt;/code&gt; and then &lt;code&gt;winget install Git.Git&lt;/code&gt;.&lt;/p&gt;
+&lt;h2 id=&#34;ssh-keys&#34; &gt;SSH Keys
+&lt;span&gt;
+    &lt;a href=&#34;#ssh-keys&#34;&gt;
+        &lt;svg viewBox=&#34;0 0 28 23&#34; height=&#34;100%&#34; width=&#34;19&#34; xmlns=&#34;http://www.w3.org/2000/svg&#34;&gt;&lt;path d=&#34;M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71&#34; fill=&#34;none&#34; stroke-linecap=&#34;round&#34; stroke-miterlimit=&#34;10&#34; stroke-width=&#34;2&#34;/&gt;&lt;path d=&#34;M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71&#34; fill=&#34;none&#34; stroke-linecap=&#34;round&#34; stroke-miterlimit=&#34;10&#34; stroke-width=&#34;2&#34;/&gt;&lt;/svg&gt;
+    &lt;/a&gt;
+&lt;/span&gt;
+&lt;/h2&gt;&lt;p&gt;When you onboard for jobs in the industry, unless you are working as a developer for a company that is 100% open-source, you will most likely need to provide someone with a public SSH key.&lt;/p&gt;
+&lt;p&gt;Follow &lt;a href=&#34;https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent#generating-a-new-ssh-key&#34;&gt;GitHub: Generating a new SSH key&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;To learn how to passwordless SSH into a remote machine, you can follow my blog post &lt;a href=&#34;https://blog.elijahlopez.ca/posts/ssh-virtualbox/&#34;&gt;How to SSH into VirtualBox&lt;/a&gt; which showcases how to copy your &lt;strong&gt;public&lt;/strong&gt; (NOT YOUR PRIVATE) ssh key into the &lt;code&gt;.ssh/authorized_keys&lt;/code&gt; file on the remote machine.&lt;/p&gt;
+&lt;h2 id=&#34;git-operations&#34; &gt;Git Operations
+&lt;span&gt;
+    &lt;a href=&#34;#git-operations&#34;&gt;
+        &lt;svg viewBox=&#34;0 0 28 23&#34; height=&#34;100%&#34; width=&#34;19&#34; xmlns=&#34;http://www.w3.org/2000/svg&#34;&gt;&lt;path d=&#34;M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71&#34; fill=&#34;none&#34; stroke-linecap=&#34;round&#34; stroke-miterlimit=&#34;10&#34; stroke-width=&#34;2&#34;/&gt;&lt;path d=&#34;M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71&#34; fill=&#34;none&#34; stroke-linecap=&#34;round&#34; stroke-miterlimit=&#34;10&#34; stroke-width=&#34;2&#34;/&gt;&lt;/svg&gt;
+    &lt;/a&gt;
+&lt;/span&gt;
+&lt;/h2&gt;&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;git init .&lt;/code&gt;
+&lt;ul&gt;
+&lt;li&gt;Initialize the current directory as a git repo&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;git init new-project&lt;/code&gt;
+&lt;ul&gt;
+&lt;li&gt;Creates a new local repo in the folder new-project&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;git clone&lt;/code&gt;
+&lt;ul&gt;
+&lt;li&gt;Cloud repo → Local repo&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Local
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;git log&lt;/code&gt;: view the log of the checked out revision&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;git branch&lt;/code&gt;: use to create a new branch&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;git tag&lt;/code&gt;: view tags&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;git switch&lt;/code&gt;  : use to switch branches&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;git checkout&lt;/code&gt; : use to checkout a commit&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;git restore -s  --&lt;/code&gt; : if you want a file to be restored to its version at another commit&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;git diff [--staged]&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;git add FILE&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;git reset FILE&lt;/code&gt; to remove changes&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;git bare repository server&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;git init --bare&lt;/code&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;problems-with-merging&#34; &gt;Problems with Merging
+&lt;span&gt;
+    &lt;a href=&#34;#problems-with-merging&#34;&gt;
+        &lt;svg viewBox=&#34;0 0 28 23&#34; height=&#34;100%&#34; width=&#34;19&#34; xmlns=&#34;http://www.w3.org/2000/svg&#34;&gt;&lt;path d=&#34;M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71&#34; fill=&#34;none&#34; stroke-linecap=&#34;round&#34; stroke-miterlimit=&#34;10&#34; stroke-width=&#34;2&#34;/&gt;&lt;path d=&#34;M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71&#34; fill=&#34;none&#34; stroke-linecap=&#34;round&#34; stroke-miterlimit=&#34;10&#34; stroke-width=&#34;2&#34;/&gt;&lt;/svg&gt;
+    &lt;/a&gt;
+&lt;/span&gt;
+&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;if you merge a branch that points to an older commit:
+&lt;ul&gt;
+&lt;li&gt;could cause conflicts in the default branch&lt;/li&gt;
+&lt;li&gt;messes up the log because commits will have multiple parents (not that important)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;solution: git rebase
+&lt;ul&gt;
+&lt;li&gt;want to move the head to the latest of a branch&lt;/li&gt;
+&lt;li&gt;read my website&amp;rsquo;s cheat codes&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;git-database&#34; &gt;Git Database
+&lt;span&gt;
+    &lt;a href=&#34;#git-database&#34;&gt;
+        &lt;svg viewBox=&#34;0 0 28 23&#34; height=&#34;100%&#34; width=&#34;19&#34; xmlns=&#34;http://www.w3.org/2000/svg&#34;&gt;&lt;path d=&#34;M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71&#34; fill=&#34;none&#34; stroke-linecap=&#34;round&#34; stroke-miterlimit=&#34;10&#34; stroke-width=&#34;2&#34;/&gt;&lt;path d=&#34;M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71&#34; fill=&#34;none&#34; stroke-linecap=&#34;round&#34; stroke-miterlimit=&#34;10&#34; stroke-width=&#34;2&#34;/&gt;&lt;/svg&gt;
+    &lt;/a&gt;
+&lt;/span&gt;
+&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;objects
+&lt;ul&gt;
+&lt;li&gt;Blob
+&lt;ul&gt;
+&lt;li&gt;A file being tracked by git&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Tree
+&lt;ul&gt;
+&lt;li&gt;A directory tracked by git&lt;/li&gt;
+&lt;li&gt;Contains a list of blob and trees&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Commit
+&lt;ul&gt;
+&lt;li&gt;A reference to a state being tracked by Git
+&lt;ul&gt;
+&lt;li&gt;Refers to a tree object&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;refs
+&lt;ul&gt;
+&lt;li&gt;heads
+&lt;ul&gt;
+&lt;li&gt;what commit each branch points to&lt;/li&gt;
+&lt;li&gt;HEAD
+&lt;ul&gt;
+&lt;li&gt;A reference to the current branch that is checked out&lt;/li&gt;
+&lt;li&gt;May refer to a commit if we are in a detached HEAD state&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;remotes
+&lt;ul&gt;
+&lt;li&gt;branches that are being tracked&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;tags
+&lt;ul&gt;
+&lt;li&gt;what commit each tag corresponds to&lt;/li&gt;
+&lt;li&gt;tags are IMMUTABLE&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#d0d0d0;background-color:#202020;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-sh&#34; data-lang=&#34;sh&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;git cat-file -t COMMIT
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;git cat-file -p COMMIT
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Can then find the blob we are looking for.&lt;/p&gt;
+&lt;h2 id=&#34;git-hooks&#34; &gt;Git Hooks
+&lt;span&gt;
+    &lt;a href=&#34;#git-hooks&#34;&gt;
+        &lt;svg viewBox=&#34;0 0 28 23&#34; height=&#34;100%&#34; width=&#34;19&#34; xmlns=&#34;http://www.w3.org/2000/svg&#34;&gt;&lt;path d=&#34;M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71&#34; fill=&#34;none&#34; stroke-linecap=&#34;round&#34; stroke-miterlimit=&#34;10&#34; stroke-width=&#34;2&#34;/&gt;&lt;path d=&#34;M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71&#34; fill=&#34;none&#34; stroke-linecap=&#34;round&#34; stroke-miterlimit=&#34;10&#34; stroke-width=&#34;2&#34;/&gt;&lt;/svg&gt;
+    &lt;/a&gt;
+&lt;/span&gt;
+&lt;/h2&gt;&lt;ul&gt;
+&lt;li&gt;Script to run when particular events occur on client or server side&lt;/li&gt;
+&lt;li&gt;chmod u+x ./.git/hooks/commit-msg.sample&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Even if the software project build system enforces enabling hooks (e.g. husky for nodejs projects), git server hooks should always be used for verification.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Problems with client-side hooks
+&lt;ul&gt;
+&lt;li&gt;not everyone will enable it&lt;/li&gt;
+&lt;li&gt;bad actors can turn off client-side hooks&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Solution: &lt;a href=&#34;https://git-scm.com/book/en/v2/Customizing-Git-Git-Hooks#_server_side_hooks&#34;&gt;server-side hooks&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Fortunately we are in an age where platforms like GitHub offer abstracted git server-side hooks (e.g. Github Actions and Forgejo Actions), and offer features where you can run scripts, use plugins, use secrets, and interact with APIs on different events like pushing updates to the server repository (origin).&lt;/p&gt;
+&lt;table&gt;
+	&lt;thead&gt;
+			&lt;tr&gt;
+					&lt;th&gt;Hook name&lt;/th&gt;
+					&lt;th&gt;  Description&lt;/th&gt;
+					&lt;th&gt;Args&lt;/th&gt;
+			&lt;/tr&gt;
+	&lt;/thead&gt;
+	&lt;tbody&gt;
+			&lt;tr&gt;
+					&lt;td&gt;pre-receive&lt;/td&gt;
+					&lt;td&gt;First script to run after a push from a client. Args are a list of references that are being pushed from stdin&lt;/td&gt;
+					&lt;td&gt;NONE&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;update&lt;/td&gt;
+					&lt;td&gt;Run once for each branch that was updated.&lt;/td&gt;
+					&lt;td&gt;BRANCH_NAME BRANCH_SHA-1_OLD BRANCH_SHA-1_NEW. Rejects only per branch.&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;post-receive&lt;/td&gt;
+					&lt;td&gt;Runs after update completion, can be used to broadcast or create a new change&lt;/td&gt;
+					&lt;td&gt;???&lt;/td&gt;
+			&lt;/tr&gt;
+	&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h3 id=&#34;tutorial-enforce-code-quality-before-push-using-pre-commit-hooks&#34; &gt;Tutorial Enforce Code Quality Before Push Using Pre-Commit Hooks
+&lt;span&gt;
+    &lt;a href=&#34;#tutorial-enforce-code-quality-before-push-using-pre-commit-hooks&#34;&gt;
+        &lt;svg viewBox=&#34;0 0 28 23&#34; height=&#34;100%&#34; width=&#34;19&#34; xmlns=&#34;http://www.w3.org/2000/svg&#34;&gt;&lt;path d=&#34;M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71&#34; fill=&#34;none&#34; stroke-linecap=&#34;round&#34; stroke-miterlimit=&#34;10&#34; stroke-width=&#34;2&#34;/&gt;&lt;path d=&#34;M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71&#34; fill=&#34;none&#34; stroke-linecap=&#34;round&#34; stroke-miterlimit=&#34;10&#34; stroke-width=&#34;2&#34;/&gt;&lt;/svg&gt;
+    &lt;/a&gt;
+&lt;/span&gt;
+&lt;/h3&gt;&lt;p&gt;In the era of AI and CI, pre-commit hooks can be used to save time and money. As a programmer we aren&amp;rsquo;t concerned about automation server spend, which is where pre-commit hooks can be useful. Since pre-commit hooks need to be enabled on the client-side, READMEs have to explicitly tell the user (or agent) to enable them or projects can use frameworks that auto-enable them like &lt;a href=&#34;https://github.com/evilmartians/lefthook&#34;&gt;Lefthook&lt;/a&gt; does for &amp;ldquo;Node.js, Ruby, Python, and many other types of projects.&amp;rdquo;&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Pre-Commit pass linting&lt;/li&gt;
+&lt;li&gt;Pre-Commit pass formatting&lt;/li&gt;
+&lt;li&gt;Pre-Commit pass type checking (will it compile?)&lt;/li&gt;
+&lt;li&gt;Pre-Commit pass tests&lt;/li&gt;
+&lt;li&gt;Pre-Commit LLM Reviewer (use grep for returning an exit code)&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id=&#34;advanced-git-tips&#34; &gt;Advanced Git Tips
+&lt;span&gt;
+    &lt;a href=&#34;#advanced-git-tips&#34;&gt;
+        &lt;svg viewBox=&#34;0 0 28 23&#34; height=&#34;100%&#34; width=&#34;19&#34; xmlns=&#34;http://www.w3.org/2000/svg&#34;&gt;&lt;path d=&#34;M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71&#34; fill=&#34;none&#34; stroke-linecap=&#34;round&#34; stroke-miterlimit=&#34;10&#34; stroke-width=&#34;2&#34;/&gt;&lt;path d=&#34;M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71&#34; fill=&#34;none&#34; stroke-linecap=&#34;round&#34; stroke-miterlimit=&#34;10&#34; stroke-width=&#34;2&#34;/&gt;&lt;/svg&gt;
+    &lt;/a&gt;
+&lt;/span&gt;
+&lt;/h2&gt;&lt;p&gt;Over the years, I&amp;rsquo;ve had to do very specific things using git. No joke, I used to just copy paste from &lt;a href=&#34;https://web.archive.org/web/20261028144652/https://elijahlopez.ca/resources/#git-advanced-tips&#34;&gt;my website&amp;rsquo;s resources page&lt;/a&gt; which lists them.&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Signing git commits with ssh keys.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Assuming you already have an ssh key&lt;/p&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;git config --global gpg.format ssh
+git config --global user.signingkey C:\Users\maste\.ssh\id_ed25519.pub
+&lt;/code&gt;&lt;/pre&gt;&lt;ol start=&#34;2&#34;&gt;
+&lt;li&gt;fix CRLF on Windows&lt;/li&gt;
+&lt;/ol&gt;
+&lt;ul&gt;
+&lt;li&gt;Use LF line endings in your IDE (if you use Windows)&lt;/li&gt;
+&lt;li&gt;Set autocrlf to input (check-out as is, check-in as is) &lt;code&gt;git config --global core.autocrlf input&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;If you have already checked out some repositories, ensure you have no unchanged changes and run: &lt;code&gt;git rm --cached -r . &amp;amp;&amp;amp; git reset --hard&lt;/code&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;ol start=&#34;3&#34;&gt;
+&lt;li&gt;Troubleshooting .gitignore&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;If your &lt;code&gt;.gitignore&lt;/code&gt; is not working as expected, it&amp;rsquo;s often because the files were already committed or there&amp;rsquo;s an encoding issue. See my guide on &lt;a href=&#34;https://blog.elijahlopez.ca/posts/gitignore-not-working/&#34;&gt;.gitignore Not Working&lt;/a&gt;.&lt;/p&gt;
+&lt;ol start=&#34;4&#34;&gt;
+&lt;li&gt;
+&lt;p&gt;Enable &lt;a href=&#34;https://blog.nilbus.com/take-the-pain-out-of-git-conflict-resolution-use-diff3/&#34;&gt;diff3&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Pasting diffs to apply code patches from other people.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Although you can use git apply for patch files, you can also simply paste the diff after running&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;git apply -&lt;/code&gt;&lt;/p&gt;
+&lt;ol start=&#34;6&#34;&gt;
+&lt;li&gt;To print only the current branch name&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;&lt;code&gt;git rev-parse --abbrev-ref HEAD&lt;/code&gt;&lt;/p&gt;
+&lt;ol start=&#34;7&#34;&gt;
+&lt;li&gt;To reorder and &amp;ldquo;squash&amp;rdquo; commits&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Ensure you do not have the default branch checked out&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;git rebase --interactive $UNTOUCHED_COMMIT&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;if you want to rebase the last n commits (2 in my case), you can run &lt;code&gt;git rebase -i HEAD^^&lt;/code&gt; where the number of ^ corresponds to &lt;em&gt;n&lt;/em&gt;. In the editor that opens up, type &amp;ldquo;squash&amp;rdquo; (in place of &amp;ldquo;pick&amp;rdquo;) to merge a commit with its predecessor (the commit listed above it).&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;git push --force&lt;/code&gt;&lt;/p&gt;
+&lt;ol start=&#34;8&#34;&gt;
+&lt;li&gt;If you are on a non-collaborating branch, and want to group your changes (committed and working) differently&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;First pick a commit you don&amp;rsquo;t want to touch: &lt;code&gt;git reset $UNTOUCHED_COMMIT&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;If you are resetting to the local HEAD of the branch you are merging from, you can use this instead:&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;git reset $(git log main --format=%H | head -1)&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;Commit your changes as desired: &lt;code&gt;git push --force&lt;/code&gt;&lt;/p&gt;
+&lt;ol start=&#34;9&#34;&gt;
+&lt;li&gt;If you want to sync with a remote branch that had its history rewritten (e.g. coworker force pushed) and you have commits on local but not on the remote (i.e. git rebase &amp;ndash;hard will not work). &amp;ndash;hard gets rid of your local commits.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;&lt;code&gt;git reset --hard &amp;quot;@{u}&amp;quot;&lt;/code&gt; of commits that were updated to the repository reference logs Shows&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;git reflog --before=2024-10-23T21:41:24.107351Zw&lt;/code&gt;&lt;/p&gt;
+&lt;ol start=&#34;10&#34;&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&#34;https://alchemists.io/articles/git_trailers&#34;&gt;Git Trailers (reading)&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Make a shell file executable once it has been staged or committed&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;&lt;code&gt;git update-index --chmod=+x foo.sh&lt;/code&gt;&lt;/p&gt;
+&lt;ol start=&#34;12&#34;&gt;
+&lt;li&gt;Updating the date of an commit amendment (commit &amp;ndash;amend).&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Linux&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;git commit --amend --date &amp;quot;$(date -R)&amp;quot;&lt;/code&gt;
+Windows &amp;amp; MacOS&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;git commit --amend --date &amp;quot;$(date)&amp;quot;&lt;/code&gt;&lt;/p&gt;
+&lt;ol start=&#34;13&#34;&gt;
+&lt;li&gt;See remote info, including the default branch&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;&lt;code&gt;git remote show origin&lt;/code&gt;&lt;/p&gt;
+&lt;ol start=&#34;14&#34;&gt;
+&lt;li&gt;Changing the remote origin (useful for when you clone before you fork)&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;&lt;code&gt;git remote remove origin ; git remote add origin https://github.com/elibroftw/RSSHub&lt;/code&gt;&lt;/p&gt;
+&lt;ol start=&#34;15&#34;&gt;
+&lt;li&gt;Reset a file to a commit SHA&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;&lt;code&gt;git checkout $COMMIT_SHA -- path/to/file&lt;/code&gt;&lt;/p&gt;
+&lt;ol start=&#34;16&#34;&gt;
+&lt;li&gt;Revert the last 3 commits in a single commit (avoids reverting manually in reverse)&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;&lt;code&gt;git revert --no-commit HEAD~3..&lt;/code&gt;&lt;/p&gt;
+&lt;ol start=&#34;17&#34;&gt;
+&lt;li&gt;How can I effectively rebase B off A so that it looks like B started from A? Assuming you want to move exactly one commit:&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;&lt;code&gt;git rebase --onto A B~ B&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;If you want to move more then one commit use:&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;git rebase --onto A old_A B&lt;/code&gt;
+.
+&lt;code&gt;git rebase -i $(git merge-base origin/HEAD HEAD)&lt;/code&gt;&lt;/p&gt;
+&lt;ol start=&#34;19&#34;&gt;
+&lt;li&gt;Store format only commits in .git-bame-ignore-revs, then configure git blame to ignore those commits.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;&lt;code&gt;git config blame.ignoreRevsFile .git-blame-ignore-revs&lt;/code&gt;&lt;/p&gt;
+&lt;h2 id=&#34;lab-tutorial-workflow&#34; &gt;Lab Tutorial Workflow
+&lt;span&gt;
+    &lt;a href=&#34;#lab-tutorial-workflow&#34;&gt;
+        &lt;svg viewBox=&#34;0 0 28 23&#34; height=&#34;100%&#34; width=&#34;19&#34; xmlns=&#34;http://www.w3.org/2000/svg&#34;&gt;&lt;path d=&#34;M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71&#34; fill=&#34;none&#34; stroke-linecap=&#34;round&#34; stroke-miterlimit=&#34;10&#34; stroke-width=&#34;2&#34;/&gt;&lt;path d=&#34;M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71&#34; fill=&#34;none&#34; stroke-linecap=&#34;round&#34; stroke-miterlimit=&#34;10&#34; stroke-width=&#34;2&#34;/&gt;&lt;/svg&gt;
+    &lt;/a&gt;
+&lt;/span&gt;
+&lt;/h2&gt;&lt;p&gt;Create a git repository called playground, push to GitHub, create a branch, commit your programming notes thus far, like the tutorials you were asked to program. For the shell script, read my advanced git tips to ensure that it remains executable.&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;Chapter 4 - Introduction to Software Projects (not published)&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>.gitignore Not Working</title>
+      <link>https://blog.elijahlopez.ca/posts/gitignore-not-working/</link>
+      <pubDate>Fri, 29 Sep 2023 13:12:40 -0400</pubDate>
+      
+      <guid>https://blog.elijahlopez.ca/posts/gitignore-not-working/</guid>
+      <description>&lt;p&gt;So your .gitignore is not working? If you already checked your file into the tree, then you will have to delete the file, commit, and then it&amp;rsquo;ll work as intended. Otherwise, in my situation, git was seeing files that are new and wouldn&amp;rsquo;t ignore them. The solution, because only on Windows, is to change the encoding to &amp;ldquo;UTF-8&amp;rdquo;. Turns out, using &lt;code&gt;echo &amp;quot;__pycache__&amp;quot; &amp;gt; .gitignore&lt;/code&gt; on Windows is a bad idea.&lt;/p&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>

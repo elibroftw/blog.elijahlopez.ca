@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Jave on ELL&#39;s Blog</title>
+    <link>https://blog.elijahlopez.ca/tags/jave/</link>
+    <description>ELL&#39;s Blog (Jave)</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en</language>
+    <lastBuildDate>Sat, 18 Jul 2020 11:19:04 -0500</lastBuildDate>
+    
+    <atom:link href="https://blog.elijahlopez.ca/tags/jave/index.xml" rel="self" type="application/rss+xml" />
+    
+    
+    <item>
+      <title>How to Ignore Value Properties in Javers</title>
+      <link>https://blog.elijahlopez.ca/posts/java-javers-ignore-value/</link>
+      <pubDate>Sat, 18 Jul 2020 11:19:04 -0500</pubDate>
+      
+      <guid>https://blog.elijahlopez.ca/posts/java-javers-ignore-value/</guid>
+      <description>&lt;p&gt;If you just want the solutions, look at the first and last code blocks. Read the whole article if you want some storytelling. Please comment if you have any feedback.&lt;/p&gt;
+&lt;p&gt;At work one day, my task was to ignore certain properties of objects when they were being compared. Suppose the object, e.g. custom vertex, had properties &lt;code&gt;{ lastUpdated, color, x, y, z, comments }&lt;/code&gt;.
+If one was comparing objects of these properties, one might not want the fields &amp;ldquo;lastUpdated&amp;rdquo; and &amp;ldquo;comments&amp;rdquo; to be involved since they are metadata and not practical properties.
+I quickly learned that &lt;a href=&#34;https://javers.org/&#34;&gt;Javers&lt;/a&gt; was being used in creating these diff objects. After reading the documentation, I came across the &lt;code&gt;@DiffIgnore&lt;/code&gt; annotation that could be used in the objects implementation to specify properties to ignore.&lt;/p&gt;
+&lt;script src=&#34;https://gist.github.com/elibroftw/159978a1b3d2c16fbcbc3c3c6e71fb48.js&#34;&gt;&lt;/script&gt;
+&lt;p&gt;The only problem with this is that I did not implement the objects I was using! The object&amp;rsquo;s I was using were imports so I hit a roadblock.
+One solution I did think of was to first get the changes with those properties I didn&amp;rsquo;t want, and then remove them from the original changes list. Of course I&amp;rsquo;d have to make a copy of the changes list since the return value of &lt;code&gt;getChanges&lt;/code&gt; is not modifiable.&lt;/p&gt;
+&lt;script src=&#34;https://gist.github.com/elibroftw/02ada4d55c06fc5851225bebe3a3c997.js&#34;&gt;&lt;/script&gt;
+&lt;p&gt;If you always think of efficiency, you&amp;rsquo;ll see that this solution is grossly inefficient even if it does get the work done. If only there was some way for the unwanted changes to not even exist in the first place.&lt;/p&gt;
+&lt;p&gt;I did a lot of reading and came across custom entities. When you are creating a Javers object, you can add objects to it with ignored properties.
+This works for some objects but I quickly learned that what I needed was to specify a value object not an Entity object as the latter requires an IdPropertyName.
+So after going to Stack Overflow and sorting questions for Javers by new I came across a comment that told the OP use registerValueObject.
+I searched it up and sure enough, it was exactly what I needed. Here&amp;rsquo;s how you would use it:&lt;/p&gt;
+&lt;script src=&#34;https://gist.github.com/elibroftw/1c266ff334d5afd81c690d3848c31e70.js&#34;&gt;&lt;/script&gt;
+&lt;h2 id=&#34;resources&#34; &gt;Resources
+&lt;span&gt;
+    &lt;a href=&#34;#resources&#34;&gt;
+        &lt;svg viewBox=&#34;0 0 28 23&#34; height=&#34;100%&#34; width=&#34;19&#34; xmlns=&#34;http://www.w3.org/2000/svg&#34;&gt;&lt;path d=&#34;M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71&#34; fill=&#34;none&#34; stroke-linecap=&#34;round&#34; stroke-miterlimit=&#34;10&#34; stroke-width=&#34;2&#34;/&gt;&lt;path d=&#34;M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71&#34; fill=&#34;none&#34; stroke-linecap=&#34;round&#34; stroke-miterlimit=&#34;10&#34; stroke-width=&#34;2&#34;/&gt;&lt;/svg&gt;
+    &lt;/a&gt;
+&lt;/span&gt;
+&lt;/h2&gt;&lt;p&gt;&lt;a href=&#34;https://javers.org/documentation/&#34;&gt;Javers Documentation&lt;/a&gt;
+&lt;a href=&#34;https://stackoverflow.com/questions/tagged/javers&#34;&gt;Stack Overflow Javers tag&lt;/a&gt;&lt;/p&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>
