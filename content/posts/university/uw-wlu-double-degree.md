@@ -35,6 +35,10 @@ If you are running AOSP 11+, like the Google Pixel 7, this is what you need to s
 
 On Linux devices, disable the certificate password and only supply the username and password given here.
 
+## Socializing
+
+Read my unlisted post for some tips and thoughts: [socializing and connecting](/posts/socializing-101.md). The pre-requisite is being able to initiate conversations effortlessly.
+
 ## Homeschool Differences
 
 ### Scholarships
