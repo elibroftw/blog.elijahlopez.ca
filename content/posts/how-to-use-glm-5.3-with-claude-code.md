@@ -1,7 +1,7 @@
 ---
 title: "How to Use GLM 5.3 With Claude Code"
 date: 2026-08-30T22:44:41-04:00
-draft: false
+draft: true
 summary: "Learn how to configure Claude Code to use GLM 5.3 via OpenRouter. Step-by-step guide on setting environment variables and selecting the gateway model."
 tags:
   - ai
