@@ -109,3 +109,48 @@ Two of my friends from high school that were in CS enrolled in both advanced mat
 ### University of Waterloo's Campus is Better
 
 It took me a couple years to realize, but the University of Waterloo campus is better. The Laurier campus seems to have cliques, but the Waterloo campus is bigger and the student areas are always filled with lots of random people you can easily socialize with. On the Laurier campus, it always feels lonely and you can't do anything about it but on the Waterloo side, it's most definitely a choice.
+
+## Difficult Terms and Courses
+
+I am proud that I never Credited a single course I've taken at my time at university. I stand by my 3.55 / 4 GPA knowing it's 100% authentic.
+
+- 2B or not to be.
+- Introduction to Combinatorics (2B)
+- Business Law (2B)
+- CS 240  Data Structures and Data Management (3A)
+- STAT 231: Statistics (2B)
+
+Term GPA and difficulty wise: 2B > 2A > 3A > 3B > 1B > 1A > 4B > 4A > 5B > 5A
+
+### BUS 288W - Organizational Behaviour 1
+
+2A
+
+Didn't like the course. Too much bullshit. Not enough practical skills. Take away from the course? You'll encounter people in organizations using jargon for things/concepts that can be described or explained using simple terms. I think we got taught structures (e.g. matrix) but not sure if that was in this course or OB 2. This was also during the pandemic, so dealing with Zoom calls. I have much better wisdom worth a few thousand dollars.
+
+### STAT 231: Statistics
+
+2B
+
+Extremely difficult for no reason. Took during pandemic? Absolutely mental.
+
+### Math 239: Introduction to Combinatorics
+
+2B
+
+After I took this course, the course was significantly reworked so this review no longer applies. Essentially, the course material was taught in 10-20 minute youtube lectures. I genuinely thought that's all that the course required. Boy was I wrong. Reading the textbook was significantly more helpful. For example, the first concept/skill you are taught is turning a recursive function into an explicit one. It's actually similar in terms of skill as knowing converting recursive code into interactive code (because you want to avoid a RDE / stack overflow). Basically: needed to study 4x more than just watching the youtube video. This was during the pandemic by the way.
+
+### CS 240: Data Structures and Data Management
+
+3A
+
+Took during pandemic. Swear to God everyone else in this class was cheating. This was hard for no reason. The template code for an assignment that used trees didn't even use smart pointers. Why are we teaching students to use unsafe pointers while safe pointers are literally available in C++? My friend who took it earlier said Algorithms was a -10 percentage from this course so I was scared, but turned out Algorithms was easier and that I did better at it (+18).
+
+## Favourite Courses
+
+- Finance 1 and 2
+  - I even made a tutorial for Finance 2 with an excel template that I shared with my entire class. I wonder if anyone remembers that still LOL.
+- Macroeconomics 2
+  - I read the entire textbook and I am very passionate about productivity, standard of living, and quality of life. Stay tuned for my youtube videos and blog posts on this subject.
+
+{{< youtube R1Rkrw-7YDI >}}
