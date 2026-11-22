@@ -15,3 +15,21 @@ Try to get into spaces where you're interacting with people 10-15 years older th
 An example for Burlington is: Bronte Creek, Spencer Smith Park / Beach, Milestones, Jersey's, Rudy's.
 
 An example for Toronto is: Toronto Music Garden, Trinity Bellwoods, Biidaasige Park, Qishr Coffee House, Consort Bar, North of Brooklyn pizza, Get Well, website for finding music events (ra, concertsto, dice). Happy hours, "JOEY" (LOL).
+
+## Rapport
+
+if you frequent a certain place, elevator, building, etc. and a lot of people there are just lounging, make an effort to greet people. MOST people are incapable of initiating conversations with strangers (without hidden intentions) and do not even greet each other (hi, good Y.).
+
+A shirt idea I have come up with:
+
+> What's an ice breaker?
+
+Anyways, simply by greeting, you become "that guy." You stand out, in a good way. People memorize your face. They memorize you. They look forward to see and hear your voice. That's the average person and beyond. Some people are cold. They think you're hitting on them for simply saying hi and asking for their name. Ignore them. Make an effort to exclude them from your friendliness. Simply being the guy who greets people builds rapport in a way I wasn't even aware of till months later. I do not view people transactionally. Actually. I am quite the opposite where my desires cannot be provided by  _regular_ people, so there's just no way I can seek something out from you. I'm simply being friendly and playful. That does get you taken advantage of. Some people value it so much you can also get mentally drained for their satisfaction.
+
+"You're the only one who says hi in the elevator."
+
+"Whenever the elevator stops at 11 [on the way down], I wonder will it be Elijah?"
+
+## Boundaries
+
+Assert boundaries. Burn bridges with people of low  integrity. Take the time to explain the boundary and explain how it's violated. Some people get it, others become defensive. Try not to burn bridges with people who do have integrity.
