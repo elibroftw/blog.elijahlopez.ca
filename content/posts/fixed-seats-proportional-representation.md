@@ -13,22 +13,21 @@ tags:
 summary: "Proposing Fixed Seats Proportional Representation (FSP-R) as a novel electoral reform for Canada, combining PR, FPTP, and ranked ballots to ensure every vote contributes to a proportional government body, with analysis of the 2021 and 2025 election data."
 ---
 
-I know the 2025 election was over a year ago, however I was cleaning up my backlog of random little coding snippets todo and one was related to updating the FSP algorithm to distribute seats within the province versus nationally plus implementing a 5% threshold.
+I know the 2025 election was over a year ago, however I was cleaning up my backlog of random little coding snippets todo and one was related to updating the FSP algorithm to distribute seats within the province versus nationally plus implementing a 5% threshold. A 5% threshold was picked arbitrarily, however based on the House of Commons requiring 12 seats for official party status (3.5% vote share), one could make an argument to reduce the threshold.
 
 I've invented a  novel solution for electoral reform in Canada called Fixed Seats Proportional Representation (FSP / FSP-R, previously called representative proportional voting) - similar to the open-list proportional representation system used by Finland where the motivating factor is that it's practical to implement.
 
-It is also more effective at ensuring that every vote contributes meaningfully to the composition of the governing body. Below are the summaries of the 2025 and 2021 Canadian general elections under the presently used [First Past the Post (FPTP)](https://www.elections.ca/res/canelecsys_e.pdf#page=9) electoral system compared to FSP. The 2021 results use the original federal-level seat distribution; the 2025 results use the updated per-province distribution.
+It is also more effective at ensuring that every vote contributes meaningfully to the composition of the governing body while promoting the values of _fairness_. Below are the summaries of the 2025 and 2021 Canadian general elections under the presently used [First Past the Post (FPTP)](https://www.elections.ca/res/canelecsys_e.pdf#page=9) electoral system compared to FSP. The 2021 results use the original federal-level seat distribution; the 2025 results use the updated per-province distribution with a 5% provincial threshold. The values of fairness is more so related at the community level than the national level. As in if a small proportion of the population in every community thinks a certain way, that does not necessitate it should be taken seriously and given weight at national representation which makes rules that would affect 95% of the population in every community! This is more true and enforceable given that the Charter of Rights and Freedoms already exists so the vocal minority can't argue they could be discriminated against by being left out. If they were serious, they would concentrate in a single community (riding) to gain representation (of what would be a single seat - so still meaningless).
 
 **2025 general election (343 seats):**
 
 |Party|FPTP Seats|FPTP Seats %|FSP Seats|FSP Seats %|Vote %|
 |:-|:-|:-|:-|:-|:-|
-|People's Party - PPC|0|0%|0|0%|0.70%|
-|Green Party|1|0.29%|2 +|0.58%|1.22%|
-|NDP-New Democratic Party|7|2.04%|22 +|6.41%|6.29%|
-|Bloc Québécois|22|6.41%|22|6.41%|6.29%|
-|Conservative|144|41.98%|142 -|41.40%|41.31%|
-|Liberal|169|49.27%|155 -|45.19%|43.76%|
+|Green Party|1|0.29%|1|0.29%|1.22%|
+|NDP-New Democratic Party|7|2.04%|13 +|3.79%|6.29%|
+|Bloc Québécois|22|6.41%|23 +|6.71%|6.29%|
+|Conservative|144|41.98%|146 +|42.57%|41.31%|
+|Liberal|169|49.27%|160 -|46.65%|43.76%|
 
 **2021 general election (338 seats):**
 
@@ -41,11 +40,11 @@ It is also more effective at ensuring that every vote contributes meaningfully t
 |Conservative|119|35.21%|115 **-**|34.02%|33.74%|
 |Liberal|160|47.34%|111 -|32.84%|32.62%|
 
-I've included these tables at the top to highlight how ineffective the current electoral system is at giving voters a voice. Yes in 2025, the difference in the share of seats and the share of the vote is narrower for both the LPC and the CPC. However, vote effectiveness is concerned about how many voters could've stayed at home for the same result.
+I've included these tables at the top to highlight how ineffective the current electoral system is at giving voters a voice. In 2025 the Liberal seat share moves closer to its vote share, but the 5% provincial threshold leaves the NDP and Greens under-represented. However, vote effectiveness is concerned about how many voters could've stayed at home for the same result.
 
 From a numerical point of view, by analyzing each district, FPTP resulted in **52.15% of all votes (8,883,902) in 2021, and 45.92% (9,019,370) in 2025, NOT GOING TOWARDS AN ELECTED MP SITTING IN THE HOUSE OF COMMONS!**.
 
-Under FSP, 99% of votes would go towards an elected candidate in 2021, and 98.07% would in 2025 (the remaining gap is concentrated in the single-seat territories, which the V3 proposal would elect by ranked ballot).
+Under FSP, 99% of votes would go towards an elected candidate in 2021, and 95.76% would in 2025. In 2025 the gap is larger because parties below the 5% provincial threshold can no longer win ridings they did not come first in, and it also accepts FPTP results from single-seat territories. In a real world implementation, territories would need to be given ranked ballots for proper fairness.
 
 {{< toc >}}
 
@@ -79,7 +78,7 @@ To incentivize and protect independent candidates, we give independents priority
 
 ## FSP Algorithm
 
-It is simply amazing that computer science can even be applied to politics. I've outlined the algorithm for FSP below. The 2021 results use the original federal-level distribution, while the 2025 results below use the updated per-province distribution (see the V2 implementation notes). It incorporates many concepts such as FPTP, Huntington-Hill (fun fact is that it is used for the electoral college points in the U.S.A.), Hare Quota, and even ranked ballots (for niche situations).
+It is simply amazing that computer science can even be applied to politics. I've outlined the algorithm for FSP below. The 2021 results use the original federal-level distribution, while the 2025 results below use the updated per-province distribution and 5% provincial threshold (see the Improvement Implementation Notes). It incorporates many concepts such as FPTP, Huntington-Hill (fun fact is that it is used for the electoral college points in the U.S.A.), Hare Quota, and even ranked ballots (for niche situations).
 
 1. Just like how it is presently, each person will vote for a candidate in their riding with some exception.
     - Voters voting for an independent candidate are allowed to rank their preferences for independent candidates with their final choice optionally being a party-affiliated candidate. This ensures that their vote won't be lost if no independent candidate won.
@@ -188,7 +187,7 @@ Reproduction is very important. My Python code, the CSV file listing both FPTP a
 
 ## 45th 2025 General Elections FPTP Versus FSP
 
-The 2025 election is the first election analyzed with the updated V2 algorithm: seats are now distributed within each province and territory rather than nationally (implementation note 1). For that reason, the 2025 FSP column is not directly comparable to the 2021 FSP column above, which keeps the original federal-level distribution. The proposed ranked ballots for single-seat territories (note 2) and the 5% national threshold (note 3) are not yet implemented in these results; the 2025 numbers use a Hare quota within each province.
+The 2025 election is the first election analyzed with the updated algorithm: seats are distributed within each province and territory rather than nationally, and a party must meet a 5% provincial vote share threshold before it can win ridings it did not come first in (implementation notes 1 and 2). For that reason, the 2025 FSP column is not directly comparable to the 2021 FSP column above, which keeps the original federal-level distribution. The proposed ranked ballots for single-seat territories (note 3) are not yet implemented in these results.
 
 Methodology: I reran the same Python code against the 2025 Elections Canada poll-by-poll data. Run `python rpv.py 45` to reproduce the results.
 
@@ -244,15 +243,15 @@ My code also aggregated votes that were not cast to the winning candidate: 9,019
 
 ### 2025 FSP Results
 
-Because the seats are distributed per province and territory, there is no single national Hare quota. The provincial quotas range from 7,657 in Nunavut to 62,134 in Ontario. There were 51 ridings where the FSP winner differs from the FPTP winner.
+Because the seats are distributed per province and territory, there is no single national Hare quota. The provincial quotas range from 7,657 in Nunavut to 62,134 in Ontario. There were 48 ridings where the FSP winner differs from the FPTP winner.
 
 | Party                                     | Seats | Seats % |
 | ------------------------------------- | -------- |----------- |
-| Green Party                          | 2        |  0.58% |
-| NDP-New Democratic Party | 22      |  6.41% |
-| Bloc Québécois                    | 22      |  6.41% |
-| Conservative                         | 142    | 41.40% |
-| Liberal                                   | 155    | 45.19% |
+| Green Party                          | 1        |  0.29% |
+| NDP-New Democratic Party | 13      |  3.79% |
+| Bloc Québécois                    | 23      |  6.71% |
+| Conservative                         | 146    | 42.57% |
+| Liberal                                   | 160    | 46.65% |
 
 Per-province/territory distribution:
 
@@ -266,16 +265,11 @@ Per-province/territory distribution:
 | Northwest Territories | 1 | Liberal 1
 | Nova Scotia | 11 | Liberal 7, Conservative 4
 | Nunavut | 1 | NDP 1
-| Ontario | 122 | Liberal 61, Conservative 54, NDP 6, Green 1
+| Ontario | 122 | Liberal 65, Conservative 57
 | Prince Edward Island | 4 | Conservative 2, Liberal 2
-| Quebec | 78 | Liberal 34, Bloc Québécois 22, Conservative 18, NDP 4
+| Quebec | 78 | Liberal 35, Bloc Québécois 23, Conservative 19, NDP 1
 | Saskatchewan | 14 | Conservative 9, Liberal 4, NDP 1
 | Yukon | 1 | Liberal 1
-
-Some notable points:
-
-- 51 ridings change hands. The most common switches are Liberal to Conservative (19), Conservative to Liberal (13), Conservative to NDP (8), Liberal to NDP (6), and Liberal to Bloc Québécois (2), with one seat each going from Bloc to Conservative, Bloc to NDP, and Conservative to Green.
-- Under FPTP, 45.92% of votes did not elect anyone. Under the provincial FSP, 98.07% of votes went to a party that won at least one seat in its province. The remaining ~1.9% is mostly votes for parties that did not clear the Hare quota in their province, plus the single-seat territories where only the winning party's votes are counted (the V3 proposal would use ranked ballots there).
 
 ### Reproducing The 2025 Results
 
