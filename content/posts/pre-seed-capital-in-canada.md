@@ -48,6 +48,8 @@ The "goto" VC based out of the USA whenever someone does tech startups (anywhere
 
 [AI Compute Access Fund](https://ised-isde.canada.ca/site/ised/en/canadian-sovereign-ai-compute-strategy/ai-compute-access-fund)
 
+Canada Growth Fund: Although announced [October 2026](https://www.techtimes.com/articles/329433/20261023/canada-commits-record-venture-capital-funding-startup-founders-wait-18-months.htm), it will be at minimum October 2027 before capital could reach founders at the earliest.
+
 ## Non-Dilutive Funding
 
 - [FoundersBeta](https://www.foundersbeta.com/startup-funding/)
