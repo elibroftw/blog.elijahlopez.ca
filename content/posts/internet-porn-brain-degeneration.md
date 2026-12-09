@@ -21,6 +21,16 @@ Preventing manifestation is a stab at porn addiction. It is known that porn addi
 
 In conclusion, porn addiction is a private problem facing many individuals and the lack of sexual education in school can lead to disastrous relationship related situations for the public. A society plagued with addiction will be objectively less happy and less content than a society without addiction. There are democratic solutions available to be deployed, however the private nature of porn addiction combined with the taboo around sexual education makes both rehabilitation and prevention a difficult task.
 
+## Secondary Thoughts
+
+Porn is an interesting topic. People from all over the political spectrum have differing thoughts on it. Some care more about the people producing it and others care about the people consuming it. A lot of people don't seem to the core detrimental effects.
+
+I still stand by this article I wrote a few years ago stating that \[Internet] Pornography is Degenerating the Human Brain. Going further than that, the human brain will degenerate from anything that causes your brain to actively refuse a solution of being content is harmful for individuals and large swaths of society.
+
+We see this in the wild. Dating apps and short-form content algorithms skew women's demands on men while porn and youtube/streaming algos skews men's demands of women resulting in expectation mismatches: intimacy, personality, recreation, finances.
+
+I don't believe porn is harmful for all people. Men have sexual desires and when their wife is unable (sick) to provide sexual companionship, I do believe porn (internet and physical) is much better than both sexual frustration and committing adultery (including non-physical intimacy with another human being).
+
 ## Bibliography
 
 Bhatia, Anmol., Lenchner, Jennifer R., Saadabadi, Abdolreza. (2023 January). Biochemistry, Dopamine Receptors. StatPearls. <https://www.ncbi.nlm.nih.gov/books/NBK538242/>

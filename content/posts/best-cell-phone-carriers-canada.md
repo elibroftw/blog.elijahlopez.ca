@@ -5,7 +5,6 @@ draft: false
 tags:
   - canada
   - tech
-  - opinion
 summary: "Review of Canadian cell phone carriers for individuals based on Boxing Day 2023 deals, ranking Public Mobile first for its website and plans, followed by Freedom Mobile, Virgin Plus, Koodo, and Fido."
 ---
 

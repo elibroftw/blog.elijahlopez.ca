@@ -4,8 +4,13 @@ date: 2023-06-10T09:23:46-04:00
 draft: false
 tags:
   - opinion
+  - tech
 summary: "Argues against paying for password managers like 1Password, advocating for free, open-source KeePassXC and highlighting its features and advantages."
 ---
+
+December, 9th 2026 Update: This article needed to be refreshed so I'll cut to the chase. If all you need is password manager, then KeepassXC + browser extension does a great job. If you are going to pay for more than that however, I suggest picking a password manager that also thinks about privacy. Specifically email aliases. ProtonPass and Apple both have this feature. It's imperative when raising our kids to instill them the behaviour and habit of single pursue emails.
+
+## Introduction
 
 So I applied for an internship position at 1Password which had Bonus points for
 

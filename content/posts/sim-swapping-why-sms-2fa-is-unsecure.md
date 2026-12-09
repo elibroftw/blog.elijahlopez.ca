@@ -5,7 +5,7 @@ draft: false
 tags:
   - cryptocurrency
   - cybersecurity
-  - opinion
+  - tech
 summary: "Explains SIM swapping risks for SMS 2FA and advises against it for financial/email security, recommending authenticator apps and secure local storage for backup codes."
 ---
 

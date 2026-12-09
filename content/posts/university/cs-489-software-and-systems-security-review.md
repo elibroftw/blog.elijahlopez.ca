@@ -4,7 +4,6 @@ date: 2024-04-03T14:49:36-04:00
 draft: false
 tags:
   - university
-  - opinion
   - cybersecurity
   - computer-science
   - review

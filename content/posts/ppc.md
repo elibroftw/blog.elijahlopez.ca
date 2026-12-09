@@ -5,7 +5,6 @@ draft: false
 tags:
   - canada
   - politics
-  - opinion
 aliases:
   - /posts/the-ppc-has-a-terrible-housing-platform/
 summary: "Policies like a 0% inflation target, respecting local zoning, and privatizing CMHC would worsen the housing affordability crisis rather than bringing balance to the market."

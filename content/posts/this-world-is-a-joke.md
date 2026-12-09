@@ -6,6 +6,7 @@ tags:
   - opinion
   - rant
   - morality
+  - philosophy
 summary: "A rant on the lack of critical thinking globally, critiquing the tolerance of male genital mutilation and discussing the rationale for abortion rights."
 ---
 

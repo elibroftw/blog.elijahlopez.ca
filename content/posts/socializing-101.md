@@ -33,3 +33,9 @@ Anyways, simply by greeting, you become "that guy." You stand out, in a good way
 ## Boundaries
 
 Assert boundaries. Burn bridges with people of low  integrity. Take the time to explain the boundary and explain how it's violated. Some people get it, others become defensive. Try not to burn bridges with people who do have integrity.
+
+## Leverage
+
+You must leverage connections the people you are with who know other people to meet the people those people know. An illustration will do with some examples.
+
+Me, J and L are at a bar. J recognizes his friend S who is part of their own group of 5. J and S say hi and are done. This is a bar with pool. I introduce myself to S and say hey we're wondering if you want to play pool. S introduces our group to their friends. We played pool with complete strangers that my friend J didn't even know. I have now become the wonderer.

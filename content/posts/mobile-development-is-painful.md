@@ -4,7 +4,8 @@ date: 2023-05-04T23:55:07-04:00
 draft: false
 tags:
   - opinion
-  - mobile
+  - tech
+  - programming
 summary: "Sharing painful experiences with cross-platform mobile development frameworks (Uno, Flutter, React Native), highlighting issues and arguing for native development (Kotlin/Swift) as a more stable alternative despite writing code twice."
 ---
 

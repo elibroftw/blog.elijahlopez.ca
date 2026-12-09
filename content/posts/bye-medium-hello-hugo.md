@@ -7,9 +7,9 @@ tags:
 summary: "I've officially moved away from blogging on clunky slow Medium to my own site using Hugo and hosted on GitHub pages. So can you."
 ---
 
-I've officially moved from blogging on Medium to my own [GitHub page](https://blog.elijahlopez.ca).
+I've officially moved from blogging on Medium to my hosting on GitHub pages.
 
-Some of the most frustrating things with Medium are: clunky comment UI, click-bait recommendations, no way to download my own articles, slower than YouTube interface, and to top it off, no dark theme.
+My frustrations with Medium are: clunky comment UI, click-bait recommendations, no way to download my own articles, slower than YouTube's interface, and no dark theme!
 
 The two things Medium does arguably well is being a blogging network and having a writing UI. The writing UI is a simpler version of Quill.js, but since I can write in Markdown,  the only good point is that the editor is in a Sans-Serif font and not a mono-space font 😂.
 

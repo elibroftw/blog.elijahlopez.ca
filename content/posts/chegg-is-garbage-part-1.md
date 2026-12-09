@@ -1,5 +1,5 @@
 ---
-title: "Macroeconomics Asset Market Question (Chegg is Garbage Pt. 1)"
+title: "Macroeconomics Asset Market Question (Chegg is Garbage)"
 date: 2024-02-02T16:20:08-05:00
 draft: false
 tags:

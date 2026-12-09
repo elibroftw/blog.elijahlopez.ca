@@ -11,6 +11,8 @@ summary: "Argues that retail investors are often misguided by market sentiment a
 
 Please repeat after me. Efficient Market Hypothesis does not mean stocks are valued fairly. It just means that stock prices reflect the latest news that is parsable by algorithms or is being parsed by many, and I mean many, decision making humans. So a news piece that is very obscure, like a journalist on Twitter is not going to have an impact on the markets unless it goes [viral (fake news example)](https://www.fiercepharma.com/marketing/eli-lilly-hit-new-twitter-blue-fake-account-forced-apologize-over-free-insulin-tweet).
 
+![LLY stock since 2022](/images/lly-2022-return.png)
+
 So what have we learned? That the market is a monolith where stock prices reflect the majority shared opine. So if most people are stupid and believe everything they read on the internet or buy stocks based on the same feelings (e.g. I shop at Costco, Costco is always packed, Costco stock will always go up). Obviously, with Costco, it's a 300B+ company that isn't correcting anytime soon. Let's take an example of "the future."
 
 ## The Future is Y. NOT

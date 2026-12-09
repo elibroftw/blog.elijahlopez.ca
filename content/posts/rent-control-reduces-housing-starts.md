@@ -2,7 +2,6 @@
 title: "Rent Control Reduces New Housing Builds"
 date: 2024-07-03T14:32:11-04:00
 tags:
-  - opinion
   - economics
   - canada
 summary: "Argues that rent control reduces new housing construction, disadvantages families and newcomers, and incentivizes renovations that displace tenants."

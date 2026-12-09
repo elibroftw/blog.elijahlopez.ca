@@ -4,6 +4,7 @@ date: 2023-11-07T21:11:40-05:00
 draft: false
 tags:
   - opinion
+  - tech
   - programming
 summary: "A letter to JetBrains detailing the author's decision to stop using their products due to high memory/storage usage of the Toolbox app and unresolved issues like the persistent Python Console bug."
 ---

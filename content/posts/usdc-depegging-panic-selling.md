@@ -5,6 +5,7 @@ draft: false
 tags:
   - opinion
   - finance
+  - cryptocurrency
 summary: "An analysis of the USDC de-pegging event in March 2023, arguing that the drop below 1:1 USD was primarily due to panic selling rather than fundamental risk, and discussing the author's perspective on the Silicon Valley Bank collapse."
 ---
 
