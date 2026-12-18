@@ -1,15 +1,31 @@
 ---
 title: "Corruption in Canada"
-date: 2023-05-17T22:29:02-04:00
+date: 2025-12-18T15:18:59+05:30
+publishDate: 2023-05-17T22:29:02-04:00
 draft: false
 tags:
   - canada
   - opinion
   - politics
+hidden: true
 summary: "Exploring examples of perceived corruption in Canada, including government expenses, conflicts of interest, inter-provincial trade issues, and critiques of government spending and contracts."
 ---
 
-Just a list of topics and links that show how corrupt Canada can be at times.
+Just a list of topics and links that show how corrupt Canada can be at times. Ordered from recent to oldest. I plan on moving this to [lenerva.com/timelines](https://lenerva.com/news-timelines). Although it may come off as partisan, I've included Brian Mulroney, and Sir John A. Macdonald,
+
+[PM Mark Carney Fined 69 USD](https://uk.finance.yahoo.com/news/carney-fined-69-not-disclosing-003648810.html) for not disclosing friendship with CEO of Telesat, which has gotten $2B in government financing.
+
+MP Marilyn Gladu: Flipped from CPC to LPC; [only then did her riding get funding](https://thedaily.ca/marilyn-gladu-caught-in-potential-criminal-bribery-scandal-over-floor-crossing-pork-for-projects/)
+
+> She sent a one page list of projects to the minister after her 2025 re election. Those projects aligned with his file but produced no results until she switched parties.
+> ...
+> discretionary federal funding programs give ministers significant leeway
+
+[MP Chris d’Entremont](https://www.cbc.ca/news/politics/floor-crosser-liberal-carney-poilievre-majority-government-9.7160473)
+
+I'll admit this isn't as much corruption
+
+> When d'Entremont announced his decision to cross, he said at the time that Carney "is offering that path with a new budget that hits the priorities I have heard most in my riding, to build strong community infrastructure and grow a stronger economy."
 
 [Governors general billed over $88,000 in clothing to taxpayers since 2017: documents](https://nationalpost.com/news/politics/governors-general-billed-over-88000-in-clothing-to-taxpayers-since-2017-documents)
 
@@ -44,6 +60,8 @@ National Post does not even link to the report. They just pick out one number. S
 
 If the economy is $1T, and the government is spending $1T, then 50% of the economy is done inefficiently. Canada is almost a communist country.
 
-## Platform
+[MP Brian Mulroney and three $100,000 cash-stuffed envelopes](https://en.wikipedia.org/wiki/Airbus_affair?googsrc=ai-uk)
 
-The goal is to maximize net revenue recovered.
+- In response to this, I propose that decision makers should be given a cut of the savings when there is more than one bid for a proposal. When there is no savings, a public report must be published detailing the differences between the two bids and the non-monetary advantages of choosing the more expensive bid. Examples include Canada's recent bids for submarines and fifth-generation fighter jets.
+
+[PM Sir John A. Macdonald Pacific Scandal of 1873](https://www.britannica.com/event/Pacific-Scandal); accepted $350k+ campaign contributions in exchange for awarding the contract to Sir Hugh Allan's syndicate. $10 CAD in 2026 dollars.

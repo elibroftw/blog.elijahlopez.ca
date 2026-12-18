@@ -7,6 +7,8 @@ tags:
 summary: "Explore a bleeding-edge list of AI: models (open weight & proprietary), benchmarks, and applications (chat, image/video/audio, dev tools, and more)."
 ---
 
+Haven't updated this in a while, stay tuned I guess?
+
 Please drop a comment if you think something is missing or want something added.
 
 Ever since the launch of ChatGPT, AI powered apps have been blowing up. Every single day there's a new AI powered app that solves a specific use case. Some of which I have no need for, but are good to know.

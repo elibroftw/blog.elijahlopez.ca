@@ -6,7 +6,6 @@ tags:
   - university
   - finance
   - investing
-  - psychology
 summary: "Notes from a university course on Behavioural Finance, covering Expected Utility Theory, Prospect Theory, cognitive and emotional biases, risk tolerance, and corporate governance."
 ---
 

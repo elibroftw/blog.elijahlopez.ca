@@ -1,11 +1,13 @@
 ---
 title: "AI Coding Leaderboard"
 date: 2025-05-05T15:33:20-04:00
-draft: false
+draft: true
 tags:
   - ai
 summary: "Explore a leaderboard of AI models ranked by coding benchmarks like SWE-bench and Codeforces. Discusses challenges and limitations of existing benchmarks."
 ---
+
+Deprecated. Just use Gemini Neon or DeepSeek Flash
 
 ## SWE-Bench Pro (Public)
 

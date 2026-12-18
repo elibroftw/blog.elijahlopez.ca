@@ -1104,6 +1104,20 @@ How to calculate savings: Investment plus current account (NX + NFP); CA = GDP -
 - Total spending by domestic residents is called absorption
   - Y - National Saving?
 
+## Small and Large Open Economies
+
+When I took the course, I presumed incorrectly that Canada is a large economy. The Bank of Canada refers to Canada as a small open economy, despite Canada having the 11th largest economy in the world.
+
+Economies/regions are determined to be large based on their influence rather than their per-capita wealth or their economic output. Does the country's domestic decisions affect the rest of the world regarding interest rates and global prices?
+
+We can think of large economies as regions with the same currency, central bank, governance:
+
+- USA
+- China
+- Eurozone
+
+An example of a small closed economy is Brazil.
+
 ### Saving and Investment in a Small Open Economy
 
 - a small economy cannot impact world real interest rate. Therefore the real interest rate is fixed

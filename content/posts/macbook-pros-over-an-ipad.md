@@ -3,8 +3,6 @@ title: "When an iPad Isn't Enough"
 date: 2024-05-07T12:28:28-04:00
 draft: false
 tags:
-  - apple
-  - ipad
   - macos
   - tech
 aliases:

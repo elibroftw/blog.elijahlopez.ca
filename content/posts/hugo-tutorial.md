@@ -4,9 +4,6 @@ date: 2021-12-17T22:18:47-05:00
 tags:
   - tutorial
   - programming
-  - hugo
-  - markdown
-  - git
 summary: "Learn how to setup a blog using Hugo and host it for free on GitHub Pages."
 ---
 

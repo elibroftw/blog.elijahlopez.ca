@@ -1,11 +1,13 @@
 ---
 title: "AI SimpleQA Leaderboard"
 date: 2025-05-02T18:50:57-04:00
-draft: false
+draft: true
 tags:
   - ai
 summary: "Compare AMIodel factuality with the SimpleQA leaderboard. Includes scores for AIME'25 (Math), Chatbot Arena, and ArenaHard benchmarks."
 ---
+
+Deprecated
 
 I've added a succinct [SimpleQA Verified (September 2025)](https://arxiv.org/abs/2509.07968) leaderboard. Only models that clear the top two or three open weight models get a place in this leaderboard.
 
