@@ -18,7 +18,7 @@ Compared to 2014, in 2025, there has been a 33% standard of living loss at the m
 
 To make back tax revenues lost, I have a few policies to introduce without increasing taxes for those earning $120k and below. (Which is the minimum income to live good without having a car payment).
 
-- Since 120k is the sweet spot in Canada (arguably 90k according to the government), that's where I believe any anti-poverty driven tax cut or basic personal amount should no longer reduce taxes. If we want to account for strictly the operational costs of car ownership, then we can target $125k - $130k (bikeshedding). Me saying this does not actually mean I think taxes should not be cut on those earning 120k - 200k, rather those tax cuts should be done after the budget is actually balanced and not before for those currently experiencing poverty and hardships.
+- Since $120k is the sweet spot in Canada (arguably $90k according to the government), that's where I believe any anti-poverty driven tax cut or basic personal amount should no longer reduce taxes. If we want to account for strictly the operational costs of car ownership, then we can target $125k - $130k (bikeshedding). Me saying this does not actually mean I think taxes should not be cut on those earning $120k - $200k, rather those tax cuts should be done after the budget is actually balanced and not before for those currently experiencing poverty and hardships.
 - Increase the capital gains inclusion to 100% for non-primary home real estate sales. Purchasing investment properties for the purpose of leveraged returns since the housing market "only goes up" due to the increase in immigration is simply a horrible misallocation of capital and allows transferring wealth from immigrants and new renters to land lords.
 - Add a per-capita (adults only) levy on municipalities equivalent to the per-capita spent on national defence. This redistributes the tax base from impoverished workers (who probably pay rent to land lords) to property owners who have a vested interest in securing their property from domestic and international threats. Canada spent $37.5B on national defence, so this mechanism will be more than enough.
 - Increase wealth taxes, specifically inheritance taxes above $4,000,000 in distributed wealth. Inheritances tax rates should be as minimal as possible and used as a measure of last resort because it admits that taxes on realized income was too little, and it can also be skirted very easily.
@@ -42,9 +42,9 @@ Minimum wage Ontario 2025: $17.60/hr -> $30,262 post-tax
 
 Groceries alone got $15,860 more expensive for someone with a minimum wage job which only pays $10,050 more in 2025.
 
-Average rent for studio went from $899/mo to $1,644/mo (10,788 -> 19,728 = +8,940). I believe average includes rent-controlled units, it's probably worse if we look exclusively at asking rents.
+Average rent for studio went from $899/mo to $1,644/mo ($10,788 -> $19,728 = +$8,940). I believe average includes rent-controlled units, it's probably worse if we look exclusively at asking rents.
 
-Overall, any adult working jobs at the minimum wage job has to make an additional $14,750/yr ($1229) just to have the same purchasing power / standard of living as a minimum wage worker in 2014! That's a ~33% decrease in real wages.
+Overall, any adult working jobs at the minimum wage job has to make an additional $14,750/yr ($1,229) just to have the same purchasing power / standard of living as a minimum wage worker in 2014! That's a ~33% decrease in real wages.
 
 Working backwards, a minimum wage worker would need to earn $57,100 to provide a worker with $45,012 after taxes. That's $27.45/hr, or 55% higher than what it is today!
 
@@ -78,7 +78,7 @@ You know what would have immediate relief? Cutting taxes to $0 for workers earni
 
 "expanding automatic tax filing and auto-enrollment initiatives for people experiencing poverty, to help ensure they receive all the federal benefits available to them"
 
-I hope you can see how funny it is for me. I know that minimum wage earners have had a decrease in real wages of 33% since 2014, need $14,000 more post-tax income to achieve the same standard of living in 2014, and pay about $3775 in taxes (excluding CPP and EI). Then I read this from the National Advisory Council on Poverty... it's hilarious. You're endorsing that being able to pay $3,775 faster is  more effective at combating poverty than having $3775 more in people's pockets.
+I hope you can see how funny it is for me. I know that minimum wage earners have had a decrease in real wages of 33% since 2014, need $14,000 more post-tax income to achieve the same standard of living in 2014, and pay about $3,775 in taxes (excluding CPP and EI). Then I read this from the National Advisory Council on Poverty... it's hilarious. You're endorsing that being able to pay $3,775 faster is  more effective at combating poverty than having $3,775 more in people's pockets.
 
 Then there's the comment about children. The 2nd way should straight up say that the CCB is not enough because 1 in 3 food bank users are under 18, representing a complete failure of the CCB to keep track with MBM.
 

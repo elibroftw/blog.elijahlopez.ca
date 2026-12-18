@@ -14,9 +14,9 @@ summary: "Climate change is real. We need to explore solutions that actually wor
 
 I'm on a roll today with blogging, I'm publishing this one from my notes because I didn't have a blog post proving I do care about climate change.
 
-It's real, it's human-influenced (anthropogenic), however - and this is a big HOWEVER - preventing climate change requires **progression** not condemnation. We need critical thinking and not [repetitive surface-level dogma](/posts/climate-change-as-a-service). Some solutions (ongoing list) I've gathered are to replace concrete, innovate in steel production, improve transportation (high-speed rail, hydrogen fuel cells), and transition to nuclear energy.
+It's real, it's human-influenced (anthropogenic), however - and this is a big HOWEVER - preventing climate change requires **progression** not condemnation. We need critical thinking and not [repetitive surface-level dogma](/posts/climate-change-as-a-service). Some solutions (work in progress) I've gathered are to replace concrete, innovate in steel production, improve transportation (high-speed rail, hydrogen fuel cells), and transition to nuclear energy.
 
-This article is a precise guide on why someone should care about climate change, what to do about it and how to fix it. I predict that the fix will be controversial but alas drastic measures get results, not complaining on a free sustainable yacht while losing public relations due to transitioning into a pro-palestine activist. The solutions section is a work in progress.
+This article is a precise guide on why someone should care about climate change, what to do about it, and how to maintain the climate going forward. I predict that the solutions I've proposed will be controversial but alas drastic ambitious measures yield results. What does not yield results is using a top 1% that allows someone to not work and using that as an opportunity to complain on a zero-carbon yacht while losing public relations due to transitioning from a cliamte change activist into a pro-palestine activist.
 
 ## Is Climate Change Real?
 
