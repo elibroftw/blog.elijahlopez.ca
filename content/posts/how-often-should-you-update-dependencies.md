@@ -3,7 +3,6 @@ title: "How Often Should You Update Dependencies?"
 date: 2024-02-05T21:57:41-05:00
 tags:
   - programming
-  - opinion
 summary: "Argues for weekly dependency updates and outlines an iterative process for updating crucial feature dependencies, including reading changelogs, fixing bugs, and testing."
 ---
 
