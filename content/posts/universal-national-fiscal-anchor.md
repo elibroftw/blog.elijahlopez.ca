@@ -8,7 +8,7 @@ tags:
   - economics
   - finance
   - politics
-summary: "How much of tax revenues actually spending on interest with all the padded revenue removed for a clearer picture of a country's finances."
+summary: "Once obligated transfers are removed from revenues, a clearler picture of the fiscal state of the  country emerges."
 ---
 
 This is a thick and technical article for those who are curious and also have an understanding of what they are looking for. For others, there is no need to read beyond the interesting bits, namely the following three paragraphs and the table.

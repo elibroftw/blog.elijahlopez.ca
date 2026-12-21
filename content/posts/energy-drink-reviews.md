@@ -3,7 +3,7 @@ title: "Energy Drink Reviews"
 date: 2023-09-15T17:06:33-04:00
 tags:
     - review
-summary: "Reviews and rates various zero-sugar carbonated energy drinks, listing preferred drinks and providing commentary on numerous brands and flavors."
+summary: "Ratings for various zero-sugar energy drinks. Comes with recommendations and commentary on numerous brands and flavors."
 ---
 
 This is my review of energy drinks. The best way to enjoy an energy drink is to drink it chilled from the fridge. I've tried using ice, but it seems like the dilution makes drinks taste worse.
@@ -17,12 +17,13 @@ These are the energy drinks I drink on a cycle when I'm not drinking new ones.
 1. Celsius Playa Vibe
 2. Celsius Orange
 3. Celsius Arctic White
-4. Celsius Mango Lemonade (RARE)
+4. Celsius Mango Lemonade
 5. Celsius Watermelon Lemonade
+6. Celsius Peach
 6. ~~Reign Energy Reignbow Sherbet~~
 7. ~~Reign Energy White Gummy Bear~~
 
-Monthly
+Sometimes
 
 - Red Bull Peach Edition
 - Red Bull Red Edition

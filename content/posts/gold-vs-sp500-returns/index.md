@@ -6,7 +6,7 @@ tags:
   - finance
   - economics
   - investing
-summary: "Gold hit $4,000 in October 2025. This is a comprehensive analysis comparing gold prices vs S&P 500 total returns for every month since 1975. I analyze the results and try to derive some insights on how gold can prove useful when there treasury bills are unable to provide expected risk-free real interest rates that are positive and significant."
+summary: "Gold hit $4,000 in October 2025. See gold vs S&P 500 total returns for every month since 1975. Analysis concludes that gold can prove useful when treasury bills are unable to provide positive and significant risk-free real interest rates."
 ---
 
 Gold crossed $4,000 per troy ounce on October 7th. Given this milestone, I wanted to investigate the claim that gold is a better investment than the S&P500. When people usually share their charts showing Gold versus the S&P500 _index_, there are a few biases I've always noticed. Of course, the same day I started doing my analysis on this topic, CNBC puts out an article [gold vs. sp500 long term returns](https://www.cnbc.com/2025/10/08/gold-vs-sp500-returns.html).

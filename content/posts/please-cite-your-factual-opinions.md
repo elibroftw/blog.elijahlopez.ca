@@ -5,7 +5,7 @@ draft: false
 tags:
   - opinion
   - life
-summary: "Argues for citing factual opinions and critiques the 'illusion of truth' online, using declining birth rates as an example."
+summary: "There's plenty of know it alls online where a simple question yields an essay without a single citation. Just 'trust me bro.' There's an illusion of truth online; that we already have things figured out, and that there's nothing more to do about it."
 ---
 
 I recently thought about why birth rates in all developed countries except for Israel are declining.

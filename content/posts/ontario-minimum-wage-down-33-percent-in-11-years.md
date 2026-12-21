@@ -7,7 +7,7 @@ tags:
 - politics
 - economics
 - canada
-summary: "Minimum wage workers lost $14,750 in annual purchasing power in 2025 compared to 2014. It's time for a tax revolution. Analysis and policy proposals inside."
+summary: "Minimum wage workers have $14,750 less in annual purchasing power in 2025 compared to 2014. It's time for a tax revolution."
 ---
 
 Compared to 2014, in 2025, there has been a 33% standard of living loss at the minimum wage equivalent to $14,750 in 2025 dollars. That translates to unintentional tax creep (since deficits go burr). The taxation policies and programs I'm advocating for based on this result are below. They can be a mix of Federal and Ontario tax policies, given that this is a [nation-wide issue](#background) and not specific to Ontario, which had the lowest total [grocery basket cost in 2025](https://www.narcity.com/average-grocery-prices-canada-by-province-2025).

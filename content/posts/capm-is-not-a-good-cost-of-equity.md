@@ -5,7 +5,7 @@ draft: false
 tags:
   - finance
   - investing
-summary: "Critiques the CAPM for calculating cost of equity, arguing its assumptions are flawed and suggesting using an investor's required rate of return instead, emphasizing insight over IQ in investing."
+summary: "The Capital asset pricing model has flawed assumptions; We should be using investors' required rate of return instead. Insight is better than IQ when it comes to investing."
 ---
 
 ## CAPM Assumptions are Not True

@@ -9,20 +9,20 @@ tags:
 aliases:
   - /posts/pre-seed-venture-capital-in-canada/
   - /posts/pre-seed-capital-in-canada/
-summary: Discover over 40 firms interested in investing in early-stage Canadian firms. This list is sorted by funding amount.
+summary: A directory for raising pre-seed capital from public avenues and over 40 VC firms with funding amounts listed.
 ---
 
 {{< toc >}}
 
 ## Introduction
 
-It would be a lie to state that there is a lack of capital in Canada. There is plenty of capital in Canada. There are many rich people in Toronto, just look at the [One Bloor West](https://condonow.com/One-Bloor-West-Condos). The problem is the lack of guidance and a lack of _risk capital_ regarding **investment in early-stage startups**, where ideas here have more merit than the ideas found in the USA (e.g. PearAI).
+It would be a lie to state that there is a lack of capital in Canada. There is plenty of capital in Canada. There are many rich people in Toronto, just look at [One Bloor West](https://condonow.com/One-Bloor-West-Condos). The problem is the lack of guidance and a lack of _risk capital_ regarding **investment in early-stage startups**, where ideas here have more merit than the ideas found in the USA (e.g. PearAI).
 
-After going to a few Ripple Ventures events, I realized there are plenty of startups in Canada, in their own niches, and there's plenty of people trying to build the next billion dollar company. There is no shortage of companies and talent. However, there is a shortage of hiring at these startups. These startups are usually one man or two man shows, or very bootstrap oriented, thus not having many paid employees, and definitely not highly paid skilled employees. Hiring can increase through capital which can either be saved or raised. Therefore, "Build Canada" should really be focusing on how to inject more capital into worthwhile lean idea/MVP startups so that they grow and hire people, thus increasing real wages.
+After attending a few Ripple Ventures events, I realized there are plenty of startups in Canada, in their own niches, and there's plenty of people trying to build the next billion dollar company. There is no shortage of companies nor talent. However, there is a shortage of job creation at these startups. These startups are usually one man or two man shows, or very bootstrap oriented. Thus, they don't have many paid employees, and definitely not highly paid skilled employees. It's possible that this is just me encountering startups that lean towards being early-stage. Hiring can increase through capital which can either be saved, raised, earned.
 
-In my opinion, the benefit to founders for raising pre-seed capital is very simple. Raise money &rarr; pay employee(s) to work on idea or work fulltime yourself &rarr; retain enough equity to **significantly** increase wealth via equity-compensation rather than cash compensation.
+In my opinion, the benefit to founders for raising pre-seed capital is very simple. Raise money &rarr; pay employee(s) to work on idea or work fulltime yourself &rarr; retain enough equity to **significantly** increase wealth via equity-compensation rather than income-compensation.
 
-Another benefit of venture capital is that founders get an immediate network and people will have a reason to hear your startup out, which can easily result to new customers due to the social network and butterfly effect.
+Another benefit of venture capital is that founders get an immediate network and people will have a reason to hear your startup out, which can easily result in new customers due to the social network and butterfly effect.
 
 ## Y Combinator Benchmark
 

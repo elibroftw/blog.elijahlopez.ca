@@ -7,7 +7,7 @@ tags:
   - canada
   - economics
   - politics
-summary: "An analysis of Canada's capital budget framework, revealing how the government misclassifies operational spending as capital investments to artificially project a balanced operating budget."
+summary: "Analyzing Canada's capital budget framework reveals how the government misclassifies some operational spending as capital investments to artificially project a balanced operating budget."
 ---
 
 My concern among other critics (regarding a balanced 'operating' budget) is that the government would  classify investments and expenditures that do not grow future tax-contributing production as capital investments. The PBO published [The Government’s Operating Budget Fiscal Anchor](https://www.pbo-dpb.ca/en/publications/RP-2627-010-S--government-operating-budget-fiscal-anchor--cible-budget-fonctionnement-gouvernement) in Sep 2026. I don't believe the PBO is as critical as I am regarding the policies that actually drive the government at meeting their fiscal anchor.

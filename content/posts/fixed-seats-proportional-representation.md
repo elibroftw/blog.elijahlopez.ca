@@ -10,7 +10,7 @@ publishDate: 2023-04-12T17:14:32-04:00
 tags:
   - canada
   - politics
-summary: "Proposing Fixed Seats Proportional Representation (FSP-R) as a novel electoral reform for Canada, combining PR, FPTP, and ranked ballots to ensure every vote contributes to a proportional government body, with analysis of the 2021 and 2025 election data."
+summary: "Proposing FSP-R as a novel electoral reform for Canada, combining PR, FPTP, and ranked ballots to ensure 95% of votes contribute to a proportional government body."
 ---
 
 I know the 2025 election was over a year ago, however I was cleaning up my backlog of random little coding snippets todo and one was related to updating the FSP algorithm to distribute seats within the province versus nationally plus implementing a 5% threshold. A 5% threshold was picked arbitrarily, however based on the House of Commons requiring 12 seats for official party status (3.5% vote share), one could make an argument to reduce the threshold.
