@@ -1,7 +1,6 @@
 ---
 title: "Desktop Games on Apple App Store"
 date: 2026-09-13T21:51:29-04:00
-draft: false
 hidden: true
 tags:
   - opinion

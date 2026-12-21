@@ -1,7 +1,6 @@
 ---
 title: "Excel FILTER Formula on Table Excluding Headers"
 date: 2024-04-08T11:30:07-04:00
-draft: false
 tags:
   - excel
   - finance

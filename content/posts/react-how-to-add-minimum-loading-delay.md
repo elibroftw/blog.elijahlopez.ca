@@ -1,7 +1,6 @@
 ---
 title: "React How to Add Minimum Loading Delay"
 date: 2025-02-09T16:31:59-05:00
-draft: false
 tags:
   - programming
   - react

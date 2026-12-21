@@ -1,7 +1,6 @@
 ---
 title: "React Native QR Code Scanner (2023)"
 date: 2023-08-05T11:13:28-04:00
-draft: false
 tags:
   - tutorial
   - programming

@@ -1,7 +1,6 @@
 ---
 title: How to Pick an LLM Quantization?
 date: 2024-04-04T19:50:28-04:00
-draft: false
 tags:
   - ai
   - python

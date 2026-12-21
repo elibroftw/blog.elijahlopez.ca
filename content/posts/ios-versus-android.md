@@ -1,7 +1,6 @@
 ---
 title: "iOS Versus Android"
 date: 2023-04-18T16:55:02-04:00
-draft: false
 summary: "Comparing iOS and Android, arguing that Android has matched or exceeded iOS in many areas, leaving few compelling reasons for an iPhone beyond specific use cases, and discussing the broader Mac vs. Windows debate."
 tags:
   - tech

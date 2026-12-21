@@ -1,7 +1,6 @@
 ---
 title: "Best Cell Phone Carriers Canada"
 date: 2024-01-02T18:14:11-05:00
-draft: false
 tags:
   - canada
   - tech

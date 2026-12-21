@@ -1,7 +1,6 @@
 ---
 title: "Pre-Seed Venture Capital in Canada"
 date: 2025-05-06T12:17:38-04:00
-draft: false
 tags:
   - canada
   - startups

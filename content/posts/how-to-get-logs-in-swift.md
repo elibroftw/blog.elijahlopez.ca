@@ -1,7 +1,6 @@
 ---
 title: "Swift - How to Get Logs"
 date: 2024-08-08T09:44:21-04:00
-draft: false
 tags:
   - swift
   - macos

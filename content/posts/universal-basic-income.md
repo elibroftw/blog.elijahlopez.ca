@@ -1,7 +1,6 @@
 ---
 title: "How a Universal Basic Income Can Improve Innovation and Raise Wages"
 date: 2022-09-28T01:07:41-04:00
-draft: false
 tags:
   - economics
 summary: "Theorizes the potential of Universal Basic Income (UBI) to boost innovation and wages by offering financial security for R&D, and discusses related concepts such as patent law reform and merit-based funding."

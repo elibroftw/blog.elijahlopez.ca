@@ -1,7 +1,6 @@
 ---
 title: "Rust JSON Manipulation"
 date: 2022-12-06T17:23:13-05:00
-draft: false
 tags:
   - programming
   - tutorial

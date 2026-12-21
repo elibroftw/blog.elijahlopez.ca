@@ -1,7 +1,6 @@
 ---
 title: "Cybersecurity Stocks (ETF Proposal)"
 date: 2024-07-08T10:07:20-04:00
-draft: false
 tags:
   - investing
   - cybersecurity

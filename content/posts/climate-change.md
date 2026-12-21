@@ -2,7 +2,6 @@
 title: "Climate Change"
 date: 2026-12-18T19:46:46+05:30
 publishDate: 2026-12-18T19:46:46+05:30
-draft: false
 tags:
  - economics
  - politics

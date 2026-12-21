@@ -1,7 +1,6 @@
 ---
 title: "How to use Google Sheets for i18n Translation Files"
 date: 2025-01-26T14:44:43-05:00
-draft: false
 tags:
     - javascript
     - programming

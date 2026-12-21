@@ -1,7 +1,6 @@
 ---
 title: "Canada Parliamentary Reform"
 date: 2024-03-04T22:07:35-05:00
-draft: false
 tags:
   - canada
   - opinion

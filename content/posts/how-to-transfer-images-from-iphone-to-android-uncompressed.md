@@ -1,7 +1,6 @@
 ---
 title: "How to Transfer Images From Iphone to Android Without Compression"
 date: 2024-01-02T16:37:43-05:00
-draft: false
 summary: "We can use WeTransfer or Firefox Send to transfer images from an iPhone to an Android device without compression"
 tags:
   - mobile

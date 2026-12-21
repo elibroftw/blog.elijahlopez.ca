@@ -1,7 +1,6 @@
 ---
 title: "A Response to Anti-Union Statements by Tobias Lütke"
 date: 2024-11-19T20:34:51-05:00
-draft: false
 tags:
   - opinion
   - politics

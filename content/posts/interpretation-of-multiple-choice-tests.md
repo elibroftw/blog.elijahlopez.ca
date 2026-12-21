@@ -1,7 +1,6 @@
 ---
 title: "Interpretation of Multiple Choice Tests"
 date: 2024-06-12T21:35:19-04:00
-draft: false
 tags:
     - math
 summary: "Analyzing multiple-choice test scores: 25% means zero knowledge, 50% knowledge yields 62.5% score. Discusses implications for teaching and assessment."

@@ -1,7 +1,6 @@
 ---
 title: "List of Unethical People"
 date: 2022-02-20T15:51:08-05:00
-draft: false
 hidden: true
 summary: "A list of individuals deemed unethical based on their actions in positions of power, using a definition of unethical as acting significantly less ethically than the author."
 ---

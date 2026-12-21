@@ -1,7 +1,6 @@
 ---
 title: "Meta Quest 3 Review"
 date: 2025-05-11T20:45:28-04:00
-draft: false
 tags:
   - review
 summary: "A personal review of the Meta Quest 3, covering the good (YouTube VR), the bad (battery life, passthrough), and the ugly (productivity, money grabs)."

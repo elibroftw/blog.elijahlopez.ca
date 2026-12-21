@@ -1,7 +1,6 @@
 ---
 title: "How to Add to PATH Environment Variable on Windows"
 date: 2023-04-21T20:02:38-04:00
-draft: false
 tags:
   - windows
   - tutorial

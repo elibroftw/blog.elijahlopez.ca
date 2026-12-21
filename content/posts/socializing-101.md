@@ -1,7 +1,6 @@
 ---
 title: "Socializing 101"
 date: 2026-11-21T21:25:06-05:00
-draft: false
 hidden: true
 summary: "Stop settling for transactional friendships. A living document for building a diverse network, find genuine mentors, and connect with people based on passion, not convenience."
 ---

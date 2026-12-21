@@ -1,7 +1,6 @@
 ---
 title: "The Three Pillars of Integrity"
 date: 2024-08-05T14:06:06-04:00
-draft: false
 tags:
   - opinion
   - philosophy

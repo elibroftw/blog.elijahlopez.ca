@@ -1,7 +1,6 @@
 ---
 title: "Critique of Wilfrid Laurier University"
 date: 2024-03-15T20:16:01-04:00
-draft: false
 tags:
   - opinion
   - university

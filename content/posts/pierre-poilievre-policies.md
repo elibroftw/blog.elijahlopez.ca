@@ -2,7 +2,6 @@
 title: "Pierre Poilievre Policies"
 date: 2025-02-10T00:01:51-05:00
 publishDate: 2022-09-22T17:39:09-04:00
-draft: false
 tags:
   - canada
   - opinion

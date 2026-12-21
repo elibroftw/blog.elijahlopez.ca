@@ -1,7 +1,6 @@
 ---
 title: "RANT: Bike Share Toronto Sucks!"
 date: 2025-02-22T12:05:02-04:00
-draft: false
 tags:
   - politics
   - opinion

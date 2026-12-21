@@ -1,7 +1,6 @@
 ---
 title: "Gigs Are Not Full Time Jobs"
 date: 2024-06-26T19:30:21-04:00
-draft: false
 tags:
   - opinion
 summary: "Argues that gig work is an income supplement, not a full-time job, critiquing guaranteed wages and proposing a cooperative model."

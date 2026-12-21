@@ -1,7 +1,6 @@
 ---
 title: "ASP.NET Core Add Versioning to Endpoints"
 date: 2024-03-07T02:05:53-05:00
-draft: false
 tags:
   - programming
   - tutorial

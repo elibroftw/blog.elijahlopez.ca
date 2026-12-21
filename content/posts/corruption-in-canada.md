@@ -2,7 +2,6 @@
 title: "Corruption in Canada"
 date: 2025-12-18T15:18:59+05:30
 publishDate: 2023-05-17T22:29:02-04:00
-draft: false
 tags:
   - canada
   - opinion

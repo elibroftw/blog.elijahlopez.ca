@@ -1,7 +1,6 @@
 ---
 title: "Windows vs. Mac"
 date: 2024-03-27T14:06:32-04:00
-draft: false
 tags:
   - tech
   - macos

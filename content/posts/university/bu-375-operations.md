@@ -1,7 +1,6 @@
 ---
 title: "BU 375 Operations"
 date: 2022-06-04T10:23:48-04:00
-draft: false
 tags:
   - university
 summary: Notes and midterm review for the BU 375 Operations course taught at Wilfrid Laurier University.

@@ -1,7 +1,6 @@
 ---
 title: "How Not to Negotiate a Job Offer"
 date: 2024-10-31T19:24:13-04:00
-draft: false
 tags:
   - life
 summary: "Learn how not to negotiate a job offer through a story about mishandling a significant salary increase with unnecessary demands."

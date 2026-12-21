@@ -1,7 +1,6 @@
 ---
 title: "Climate Change as a Service™"
 date: 2024-04-25T00:54:03-04:00
-draft: false
 tags:
   - opinion
   - canada

@@ -1,7 +1,10 @@
 ---
 title: ".gitignore Not Working"
 date: 2023-09-29T13:12:40-04:00
-draft: false
+tags:
+    - git
+    - windows
+    - troubleshooting
 summary: "Troubleshooting guide for `.gitignore` not working, covering issues with already committed files and incorrect file encoding on Windows."
 ---
 

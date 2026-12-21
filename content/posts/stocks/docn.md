@@ -1,7 +1,6 @@
 ---
 title: "Why DigitalOcean (DOCN) is not a Buy"
 date: 2024-10-04T18:35:37-04:00
-draft: false
 tags:
   - finance
   - investing

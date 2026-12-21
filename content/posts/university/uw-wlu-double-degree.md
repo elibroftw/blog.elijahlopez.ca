@@ -1,7 +1,6 @@
 ---
 title: "UW WLU Double Degree (BCS/BBA)"
 date: 2021-12-17T21:36:13-05:00
-draft: false
 tags:
   - university
 summary: "What you should know about the program and the University environment from someone who graduated in 2024 (2019 cohort)."

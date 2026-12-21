@@ -1,7 +1,6 @@
 ---
 title: "That Time I Went to a Dog Food Eating Convention"
 date: 2025-04-28T18:18:44-04:00
-draft: false
 tags:
   - satire
 summary: When I saw the sign for "Dog Food Eating Convention," curiosity drew me in...

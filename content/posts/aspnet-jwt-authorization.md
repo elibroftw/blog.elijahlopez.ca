@@ -1,7 +1,6 @@
 ---
 title: "ASP.NET Core JWT Authorization"
 date: 2023-05-03T13:14:55-04:00
-draft: false
 tags:
   - programming
   - tutorial

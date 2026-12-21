@@ -1,7 +1,6 @@
 ---
 title: "BU 449 Fixed Income Analysis"
 date: 2024-05-09T15:59:30-04:00
-draft: false
 tags:
   - university
   - finance

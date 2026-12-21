@@ -1,7 +1,6 @@
 ---
 title: "How to Install Ruby on MacOS"
 date: 2024-02-05T21:28:03-05:00
-draft: false
 tags:
   - macos
   - tutorial

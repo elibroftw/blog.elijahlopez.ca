@@ -1,7 +1,6 @@
 ---
 title: "Linux USB Formatting Issues"
 date: 2022-07-24T21:03:20-04:00
-draft: false
 tags:
   - linux
   - windows

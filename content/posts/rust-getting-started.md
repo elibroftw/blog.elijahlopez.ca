@@ -1,7 +1,6 @@
 ---
 title: "Rust Getting Started"
 date: 2022-12-06T16:55:43-05:00
-draft: false
 tags: [
     "programming",
     "tutorial",

@@ -1,7 +1,6 @@
 ---
 title: "Improving Safety and Efficiency of Payment System using AI and Quantum Computing"
 date: 2024-05-27T16:03:52-04:00
-draft: false
 authors:
   - Ajit Desai
 tags:

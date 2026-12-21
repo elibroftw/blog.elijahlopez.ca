@@ -1,7 +1,6 @@
 ---
 title: "Monero Onboarding for Windows Developers"
 date: 2022-12-03T12:58:50-05:00
-draft: false
 tags:
   - monero
   - cryptocurrency

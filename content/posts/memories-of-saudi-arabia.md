@@ -1,7 +1,6 @@
 ---
 title: "Memories of Saudi Arabia"
 date: 2023-02-03T23:56:22-05:00
-draft: false
 tags:
   - memories
 summary: "Recollections of childhood memories from living in Riyadh, Saudi Arabia around 2005-2006, including everyday moments, significant events, and cultural experiences."

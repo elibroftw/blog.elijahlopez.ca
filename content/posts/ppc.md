@@ -1,7 +1,6 @@
 ---
 title: Dismantling the PPC
 date: 2024-04-23T15:12:10-04:00
-draft: false
 tags:
   - canada
   - politics

@@ -1,7 +1,6 @@
 ---
 title: "Python Get LAN IPv4 Address"
 date: 2023-02-04T01:30:27-05:00
-draft: false
 tags:
   - tutorial
   - programming

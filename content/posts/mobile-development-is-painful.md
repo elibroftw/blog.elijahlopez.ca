@@ -1,7 +1,6 @@
 ---
 title: "Mobile Development Is Painful"
 date: 2023-05-04T23:55:07-04:00
-draft: false
 tags:
   - opinion
   - tech

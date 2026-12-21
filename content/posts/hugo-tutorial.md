@@ -65,7 +65,6 @@ If you are like me, you can follow the tutorial that [copies my site](#copying-m
 8. Use `hugo new content/posts/POST.md` to create a new post
     - Alternative: use the hugo helpers, "Hugo: create content" command
 9. Use `hugo serve -D` when drafting the post and see your changes at [http://localhost:1313/](http://localhost:1313/)
-10. Set `draft: false` after you are done drafting a post
 11. Add README.md with `git clone --recurse-submodules -j8 https://github.com/USERNAME/blog.git` clone instructions
 12. Commit and push to origin (GitHub)
 13. To update your themes, use `git submodule update --remote --merge`

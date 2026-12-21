@@ -1,7 +1,6 @@
 ---
 title: "Open-Debate Platform"
 date: 2022-03-18T22:58:03-04:00
-draft: false
 tags:
     - ethics
     - politics

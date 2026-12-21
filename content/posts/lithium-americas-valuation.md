@@ -1,7 +1,6 @@
 ---
 title: "Lithium Americas Valuation (LAC)"
 date: 2024-04-20T21:39:42-04:00
-draft: false
 tags:
   - finance
   - investing

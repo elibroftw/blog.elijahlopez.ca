@@ -1,7 +1,6 @@
 ---
 title: "CS 456 Computer Networks"
 date: 2024-05-07T08:29:57-04:00
-draft: false
 tags:
   - university
   - computer-science

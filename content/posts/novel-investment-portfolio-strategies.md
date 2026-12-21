@@ -1,7 +1,6 @@
 ---
 title: "Novel Investment Portfolio Strategies"
 date: 2024-02-29T14:36:16-05:00
-draft: false
 tags:
   - finance
   - investing

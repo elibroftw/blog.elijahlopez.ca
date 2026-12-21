@@ -1,7 +1,6 @@
 ---
 title: "How Often Should You Update Dependencies?"
 date: 2024-02-05T21:57:41-05:00
-draft: false
 tags:
   - programming
   - opinion

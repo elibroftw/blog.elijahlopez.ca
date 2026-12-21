@@ -2,7 +2,6 @@
 title: "Ontario Real Minimum Wage Down 33% in 11 Years"
 date: 2026-12-18T15:18:59+05:30
 publishDate: 2025-11-10T15:18:59+05:30
-draft: false
 tags:
 - politics
 - economics

@@ -1,7 +1,6 @@
 ---
 title: "Finance Knowledge Database"
 date: 2023-09-08T14:15:12-04:00
-draft: false
 tags:
   - finance
 summary: "A finance knowledge database defining terms related to lending and M&A from a private debt internship, including loan types, financial ratios, agreements, and key concepts."

@@ -1,7 +1,6 @@
 ---
 title: "Registering Default File Handler's in Windows with Python"
 date: 2021-05-30T22:51:53-05:00
-draft: false
 tags:
   - tutorial
   - programming

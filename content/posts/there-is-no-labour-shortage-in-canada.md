@@ -1,7 +1,6 @@
 ---
 title: "There Is No Labour Shortage in Canada"
 date: 2024-02-29T21:14:08-05:00
-draft: false
 tags:
   - canada
   - opinion

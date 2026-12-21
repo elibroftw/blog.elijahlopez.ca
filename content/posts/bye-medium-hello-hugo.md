@@ -1,7 +1,6 @@
 ---
 title: "Bye Medium, Hello Hugo + GitHub Pages"
 date: 2022-01-01T12:20:08-05:00
-draft: false
 tags:
   - opinion
 summary: "I've officially moved away from blogging on clunky slow Medium to my own site using Hugo and hosted on GitHub pages. So can you."

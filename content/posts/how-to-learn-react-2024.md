@@ -1,7 +1,6 @@
 ---
 title: "How to Learn React in 2024"
 date: 2024-04-20T23:08:09-04:00
-draft: false
 tags:
   - programming
   - tutorial

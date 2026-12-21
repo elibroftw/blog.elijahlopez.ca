@@ -1,7 +1,6 @@
 ---
 title: "Awesome Monero"
 date: 2024-07-04T08:48:18-04:00
-draft: false
 tags:
   - monero
   - cryptocurrency

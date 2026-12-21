@@ -1,7 +1,6 @@
 ---
 title: "The Chicken District of Burlington, Ontario"
 date: 2024-11-04T18:10:02-05:00
-draft: false
 tags:
   - review
 summary: "Review of chicken restaurants in Burlington, Ontario's 'Chicken District,' including Dave's Hot Chicken, Chic-fil-a, KFC, and more."

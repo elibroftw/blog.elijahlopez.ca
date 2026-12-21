@@ -1,7 +1,6 @@
 ---
 title: "BU 493 Behavioural Finance"
 date: 2024-05-07T18:44:40-04:00
-draft: false
 tags:
   - university
   - finance

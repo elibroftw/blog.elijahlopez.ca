@@ -1,7 +1,6 @@
 ---
 title: "ASP.NET Core Hyphen Separated (Kebab) Routes"
 date: 2023-01-29T14:37:16-05:00
-draft: false
 tags:
   - programming
   - tutorial

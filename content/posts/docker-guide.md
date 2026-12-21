@@ -1,7 +1,6 @@
 ---
 title: "Docker Guide"
 date: 2024-04-15T13:27:34-04:00
-draft: false
 tags:
   - computer-science
   - docker

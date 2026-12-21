@@ -1,7 +1,6 @@
 ---
 title: "Gold vs S&P500 Annualized Return by Month Invested (Jan 1975 - Sep 2025)"
 date: 2025-10-09T12:33:38-04:00
-draft: false
 tags:
   - finance
   - economics

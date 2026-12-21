@@ -1,7 +1,6 @@
 ---
 title: "Bash & Linux Helpers"
 date: 2022-02-14T14:06:30-05:00
-draft: false
 tags:
   - tutorial
   - programming

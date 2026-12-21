@@ -1,7 +1,6 @@
 ---
 title: "Best QR Code Scanner for Android"
 date: 2023-07-29T13:19:50-04:00
-draft: false
 archived: "Thank goodness as of Pixel 7 or whatever, Android users don't need to install QR code apps and can just use the camera app."
 tags:
   - mobile

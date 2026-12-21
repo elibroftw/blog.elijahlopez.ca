@@ -1,7 +1,6 @@
 ---
 title: "CS 350 Operating Systems"
 date: 2023-01-10T14:56:10-05:00
-draft: false
 tags:
   - university
   - computer-science

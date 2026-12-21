@@ -1,7 +1,6 @@
 ---
 title: "RANT: This World Is a Joke"
 date: 2024-05-28T20:13:57-04:00
-draft: false
 tags:
   - opinion
   - rant

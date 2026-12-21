@@ -1,7 +1,6 @@
 ---
 title: "Why Monero Is the Best Crypto-Currency"
 date: 2021-10-24T11:37:57-05:00
-draft: false
 tags:
   - monero
   - cryptocurrency

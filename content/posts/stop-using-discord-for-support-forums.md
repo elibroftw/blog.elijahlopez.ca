@@ -1,7 +1,6 @@
 ---
 title: "Stop Using Discord for Support Forums"
 date: 2023-12-31T14:20:47-05:00
-draft: false
 tags:
   - opinion
   - tech

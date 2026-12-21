@@ -1,7 +1,6 @@
 ---
 title: "Python Glob Multiple Filetypes"
 date: 2024-02-02T16:41:37-05:00
-draft: false
 tags:
   - tutorial
   - programming

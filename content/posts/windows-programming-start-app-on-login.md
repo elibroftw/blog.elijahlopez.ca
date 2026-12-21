@@ -1,7 +1,6 @@
 ---
 title: "Windows Programming: Start App on Login"
 date: 2023-06-29T20:22:04-04:00
-draft: false
 tags:
   - tutorial
   - programming

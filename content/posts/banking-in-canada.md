@@ -1,7 +1,6 @@
 ---
 title: "Banking in Canada"
 date: 2024-07-07T19:49:59-04:00
-draft: false
 tags:
   - canada
   - finance

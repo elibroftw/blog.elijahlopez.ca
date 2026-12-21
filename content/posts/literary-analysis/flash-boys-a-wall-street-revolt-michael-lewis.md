@@ -1,7 +1,6 @@
 ---
 title: "Flash Boys: A Wall Street Revolt by Michael Lewis"
 date: 2024-05-28T16:05:02-04:00
-draft: false
 tags:
   - finance
   - university

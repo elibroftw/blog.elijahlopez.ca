@@ -1,7 +1,6 @@
 ---
 title: "Economic Analysis of Crypto Currency"
 date: 2024-04-16T12:10:54-04:00
-draft: false
 tags:
   - cryptocurrency
   - economics

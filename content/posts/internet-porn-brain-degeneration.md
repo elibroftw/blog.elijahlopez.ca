@@ -1,7 +1,6 @@
 ---
 title: "Internet Pornography is Degenerating The Human Brain"
 date: 2023-05-11T12:40:02-04:00
-draft: false
 tags:
   - opinion
 summary: "An analysis arguing that internet pornography contributes to brain degeneration, particularly in young men, due to overstimulation. The post discusses psychological/social impacts and explores challenges and potential solutions for addressing porn addiction."

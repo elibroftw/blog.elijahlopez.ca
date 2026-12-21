@@ -2,7 +2,6 @@
 title: "Commentary on Canada's Budget Under PM Carney"
 date: 2026-12-19T22:36:22+05:30
 publishDate: 2026-12-19T22:36:22+05:30
-draft: false
 tags:
   - canada
   - economics

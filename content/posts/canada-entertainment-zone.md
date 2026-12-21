@@ -1,7 +1,6 @@
 ---
 title: "New Brunswick Entertainment Zone"
 date: 2022-12-13T21:16:04-05:00
-draft: false
 hidden: true
 tags:
   - canada

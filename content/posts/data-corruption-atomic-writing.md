@@ -1,7 +1,6 @@
 ---
 title: "PSA: Avoid Data Corruption by Syncing to the Disk"
 date: 2025-02-09T14:07:09-05:00
-draft: false
 tags:
   - programming
   - rust

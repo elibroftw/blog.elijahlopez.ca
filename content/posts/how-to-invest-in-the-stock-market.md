@@ -1,7 +1,6 @@
 ---
 title: "How to Invest in the Stock Market as a Canadian"
 date: 2022-05-20T01:18:18-04:00
-draft: false
 tags:
   - canada
   - finance

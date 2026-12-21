@@ -1,7 +1,6 @@
 ---
 title: "AI Awesome List"
 date: 2025-05-02T22:55:04-04:00
-draft: false
 tags:
   - ai
 summary: "Explore a bleeding-edge list of AI: models (open weight & proprietary), benchmarks, and applications (chat, image/video/audio, dev tools, and more)."

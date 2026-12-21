@@ -2,7 +2,6 @@
 title: "Interest Ratios of Advanced Economies in the World"
 date: 2026-12-19T23:36:22+05:30
 publishDate: 2026-12-19T23:36:22+05:30
-draft: false
 tags:
   - canada
   - economics

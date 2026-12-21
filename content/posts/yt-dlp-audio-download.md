@@ -1,7 +1,6 @@
 ---
 title: "yt-dlp Audio Download Tutorial"
 date: 2023-05-22T20:33:19-04:00
-draft: false
 tags:
   - tutorial
 ---

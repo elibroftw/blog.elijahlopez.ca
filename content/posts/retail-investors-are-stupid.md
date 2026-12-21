@@ -1,7 +1,6 @@
 ---
 title: "Retail Investors Are Stupid"
 date: 2024-03-06T22:25:52-05:00
-draft: false
 tags: [
   'finance',
   'opinion'
