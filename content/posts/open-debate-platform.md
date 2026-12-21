@@ -13,19 +13,18 @@ summary: "Inspired by open-source principles, we can design a platform that faci
 I wasn't able to put all the details from my mind into this document, but hopefully
 the spirit can be conveyed even if the technical design may be incomplete.
 
-> Democracy cannot guarantee truth, but can be used to guide discussion ... under a set of rules.
+> [Democracy cannot guarantee truth](/posts/converging-opinions#the-failure-of-majority-rule), but can be used to guide discussion ... under a set of rules.
 
 ## Open-Debate Platform
 
-Open-debate platform (ODP) or open-source debate, strongly inspired by open-sourcecode platforms, is about like minded users cooperating informally in order to produce formal arguments in a structured and multiple opinion debate. A debate in this context is simply a question asking for answers. The purpose is to converge and display answers. It's about helping people
-finding the truth without bias. If people want to know the best language to learn, they will probably be greeted with "English"
+Open-debate platform (ODP) or open-source debate, strongly inspired by open-sourcecode platforms, is about like minded users cooperating informally in order to produce formal arguments in a structured and multiple opinion debate. A debate in this context is simply a question asking for answers. The purpose is to converge and display answers. It's about helping people [finding the truth without bias](/posts/converging-opinions). If people want to know the best language to learn, they will probably be greeted with "English"
 but if they don't agree that the reasons apply to them, they can look at the next alternative and so on. The platform
 allows for efficient analysis of all opinions and arguments. Parts of the implementation follow. I say parts, because there might be race conditions, but the purpose of this document is to communicate the spirit of ODP so that technical solutions can be used and created to preserve and scale this spirit.
 
 <details>
 <summary>Controversy and Extremism</summary>
 Controversy and extremism is expected on a platform like this. The entire point is for an open discussion to
-stamp out objectively wrong opinions. For example, murder is wrong; An argument pertaining to killing
+[stamp out objectively wrong opinions](/posts/converging-opinions#lessons-from-history). For example, murder is wrong; An argument pertaining to killing
 would most likely delve into the definition of murder. However, the platform converges upon arguments that are
 able to defend their position.
 
@@ -179,7 +178,7 @@ a platform and classify or declassify it as an open-debate platform.
 
 ## Remarks
 
-I'm not sure when I'll be able to implement this, but I'm leaving this here for someone to pursue. My goal with this is to improve unity and reduce polarizations. We need to stop with the harassment of people that hold an opinion. An opinion is much different from
+I'm not sure when I'll be able to implement this, but I'm leaving this here for someone to pursue. My goal with this is to improve unity and reduce polarizations. As discussed in [The Complexity of Truth](/posts/converging-opinions#the-complexity-of-truth), we need to stop with the harassment of people that hold an opinion. An opinion is much different from
 an action and we need to make that distinction by showing our tolerance for opposing opinions.
 
 There are people who think it's okay for the tolerant to be intolerant of the intolerant but that's contradictory. The best way

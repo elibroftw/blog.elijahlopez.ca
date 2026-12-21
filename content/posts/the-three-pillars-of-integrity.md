@@ -5,6 +5,7 @@ draft: false
 tags:
   - opinion
   - philosophy
+  - wisdom
 summary: "Intelligence, Ethics, and Philosophy. How do we  gauge these qualities in individuals?"
 ---
 

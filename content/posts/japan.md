@@ -5,6 +5,7 @@ draft: true
 tags:
   - philosophy
   - travel
+  - memories
 summary: "Discovering Japan helped me realize I wasn't an introvert; I was just in an environment stacked against my archetype. Here's how Japan unlocked my true, extroverted self."
 ---
 
@@ -43,3 +44,7 @@ Japan is inspiring. I walked into a bookstore and saw an art piece and I bought 
 The less I say the better, in real life is where this type of conversation belongs.
 
 So go to Japan if you haven't. I will try to exhume that sort of energy in Canada, but will be back in Japan if I cannot make it work here.
+
+## Appreciation
+
+- Food, Pictures, etc. will go here.
