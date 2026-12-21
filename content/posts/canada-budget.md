@@ -24,7 +24,6 @@ Work in progress as of 12/20/2026: categorizing policies announced in Budget 202
 | **Reported Operating Balance** | $11.2B | $3B |
 | **Operational Misclassification (Dissent)** | TBD | ($15.08B) |
 | **Adjusted Operating Balance** | **TBD** | -12B |
-| | | |
 | **Claimed Capital Investment** | TBD | $59.65B |
 | **Actual Capital Investment (Net)** | **TBD** | **$44.57B** |
 
@@ -34,7 +33,7 @@ All numbers are based on the 2029–2030 projections since balancing the budget 
 
 ### Budget 2025 Capital Investments
 
-($42.94B)
+$42.94B
 
 - Investing in Canada Infrastructure Program ($3.2B): benefit of the doubt that this will generate tax revenues
 - Other provincial, territorial, and municipal infrastructure investments ($6B): benefit of the doubt that this will generate tax revenues
@@ -70,7 +69,7 @@ All numbers are based on the 2029–2030 projections since balancing the budget 
 
 ### Budget 2025 Dissent
 
-($15.08B)
+$15.08B
 
 - Clean Technology Investment Tax Credit: the adoption of clean technology by existing operating companies is a stated goal of the government. This tax credit benefits profitable corporations the most and essentially acts as a way for them to come into compliance and avoid industrial carbon pricing. In effect, this tax credit in conjunction with industrial carbon pricing, is used as a way to incentivize companies to maintain levels of production rather than expanding them. As someone who does care about [real solutions to climate change](/posts/climate-change), I would increase this refundable tax credit from 30% to 100% (with more audits) and I would scrap the credit by simply creating a specialized class in Accelerated Investment Incentive that includes labour. This tax credit is an example of government legislation being needlessly complicated, misunderstanding incentives, being stingy with tax revenue, and not doing enough about a topic they said they cared about in the first place! There would be no reason to be against industrial carbon pricing if clean technology investment was categorized as a 100% deductible AII property.
 - [Canada Community-Building Fund](https://www.buildingcommunities.ca/): most of these local infrastructure projects aren't enabling for-profit growth to take place. Speaking conservatively, these should be placed in the operational expenditures, since the spending is the economic output itself.
