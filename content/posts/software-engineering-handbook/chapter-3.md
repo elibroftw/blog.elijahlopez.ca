@@ -3,9 +3,9 @@ title: "SWE Handbook Chapter 3 - Version Control System (Git)"
 date: 2026-12-21T14:55:03+05:30
 publishDate: 2026-12-21T14:55:03+05:30
 tags:
-    - swe-handbook
-    - git
-    - programming
+  - swe-handbook
+  - git
+  - programming
 summary: "An introduction to Git as a distributed version control system for archiving, collaboration, and recovery. Covers installation, SSH authentication, basic operations, Git's internal database structure, merge conflicts, rebasing, automating tasks with Git hooks, and some cheat codes."
 aliases: ["/posts/software-engineering-handbook/chapter-3"]
 ---
