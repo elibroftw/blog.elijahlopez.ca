@@ -1,13 +1,13 @@
 ---
 title: "How to SSH Into VirtualBox"
 date: 2023-11-19T14:22:42-05:00
-draft: false
 tags:
   - programming
   - tutorial
   - ssh
   - vscode
   - virtual-box
+aliases: ["posts/ssh-into-virtualbox"]
 summary: "Tutorial on how to SSH into a VirtualBox VM by configuring port forwarding, installing openssh-server, and setting up password-less SSH from Windows or Linux."
 ---
 
