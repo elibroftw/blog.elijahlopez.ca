@@ -31,7 +31,7 @@ The definition of _Adjusted Interest Ratio_: the interest expense as a percentag
 | Switzerland    | 2.58%  |       |
 | Germany        | 2.54%  |       |
 
-After calculating the interest ratio of these countries, it's easy to see that France and Italy are in deeper shit than Canada. I cannot make a statement about Japan because I'm not as familiar with their  taxation system and economics (e.g. YEN depreciation). There are of course more countries I plan on analyzing: Singapore, Ireland, New Zealand, Poland, Estonia, Latvia, Lithuania, Sweden, Denmark, Netherlands, Belgium, Austria. Intentioanlly excluding China and Russia.
+After calculating the interest ratio of these countries, it's easy to see that France and Italy are in deeper shit than Canada. I cannot make a statement about Japan because I'm not as familiar with their  taxation system and economics (e.g. YEN depreciation). There are of course more countries I plan on analyzing: Singapore, Ireland, New Zealand, Poland, Estonia, Latvia, Lithuania, Sweden, Denmark, Netherlands, Belgium, Austria, Spain. Intentioanlly excluding China and Russia.
 
 When we measure the adjusted interest ratio, we are gauging not just fiscal mismanagement of the government, but also the possibility of future taxation, either through higher tax rates, or through inflation and tax creep. Worse, we area also able to gauge how at risk the country is at managing the debt burden after borrowing for an "unexpected" emergency.
 
