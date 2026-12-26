@@ -277,6 +277,10 @@ Invested in Cohere so there's that. This is probably the VC to target if you're 
 
 **[Staircase Ventures](https://staircaseventures.com/our-philosophy/)**
 
+- [Auto Inference Inc.](https://www.theglobeandmail.com/business/technology/article-meet-the-toronto-startup-looking-to-help-companies-tame-soaring-ai/)
+
+> Other investors in the round included Toronto-headquartered Radical Ventures, climate fund Congruent Ventures out of San Francisco and Oslo-based Propagator Ventures
+
 **[Pender Ventures](https://www.penderventures.com/)**
 
 - Vancouver
@@ -368,6 +372,8 @@ This will be moved to a new post in the future called Startup Kit, but its just 
 - [Velocity](https://www.velocityincubator.com/)
 - [DMZ](https://dmz.torontomu.ca/incubator)
 - [MaRS Discovery District](https://www.marsdd.com/startups/)
+
+My notes just say to talk about the Vector institute. So I'm just leaving that here for you to research yourself.
 
 ## Open Source
 
