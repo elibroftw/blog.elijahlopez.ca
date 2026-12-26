@@ -36,6 +36,10 @@ If you are running AOSP 11+, like the Google Pixel 7, this is what you need to s
 
 On Linux devices, disable the certificate password and only supply the username and password given here.
 
+## UWaterloo CS Courses
+
+If you use Termux, any jobs you submit will persist through SSH disconnects. This is more relevant in 2nd and 3rd year, but by the time you get there, I think the world is going to drastically change where blue collar work (or _savvy_ entrepenuership) is where stacking bread (wealth accumulation) will happen.
+
 ## Socializing
 
 Read my unlisted post for some tips and thoughts: [socializing and connecting](/posts/socializing-101.md). The pre-requisite is being able to initiate conversations effortlessly.
