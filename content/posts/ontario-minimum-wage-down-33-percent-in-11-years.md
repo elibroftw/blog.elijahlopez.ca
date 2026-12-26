@@ -1,63 +1,99 @@
 ---
-title: "Ontario Real Minimum Wage Down 33% in 11 Years"
-date: 2026-12-18T15:18:59+05:30
-publishDate: 2025-11-10T15:18:59+05:30
+title: "What Ontario’s Minimum Wage Buys a Toronto Renter"
+date: 2026-12-27T03:46:00+05:30
+publishDate: 2026-12-27T03:46:00+05:30
 tags:
 - politics
 - economics
 - canada
-summary: "Minimum wage workers have $14,750 less in annual purchasing power in 2025 compared to 2014. It's time for a tax revolution."
+summary: "A new Toronto studio lease and groceries left my example minimum-wage worker with $123.51 a month in 2025. I checked the math against Canada’s official poverty line."
 ---
 
-Compared to 2014, in 2025, there has been a 33% standard of living loss at the minimum wage equivalent to $14,750 in 2025 dollars. That translates to unintentional tax creep (since deficits go burr). The taxation policies and programs I'm advocating for based on this result are below. They can be a mix of Federal and Ontario tax policies, given that this is a [nation-wide issue](#background) and not specific to Ontario, which had the lowest total [grocery basket cost in 2025](https://www.narcity.com/average-grocery-prices-canada-by-province-2025). Given that the Federal government already has a Canada workers benefit (CWB), the easiest way is to expand that program from $1,633 for single individuals to $7,000 for single individuals with a minimum income of 48 weeks worth of working minimum wage at 40 hours a week and increasing the maximum income from $37,742 to $45,012 (assuming taxes are cut) or $57,100 assuming no change to the tax brackets. No phase out.
+How do you pay for a month of TTC rides, hydro, a phone and tenant insurance with **$123.51**? That's how much my example worker had left each month in 2025 after signing a new Toronto studio lease and buying groceries on Ontario's minimum wage.
 
-- A tax rate of 0% up to $45,012 (or a modification of the basic personal amounts to achieve similar results)
-- Negative tax rates capped at $8,000/yr in rebates so that adults working minimum wage  full time are grossed up to $45,012. A $45,012/yr income more accurately reflects what the minimum wage should be (without tax). People who are able to earn that working full time should not compare themselves as "working harder" than those earning less than them. In fact, this tax adjustment will increase leisure, and increase job opportunities for those who already supply labour to fund [leisure](https://blog.elijahlopez.ca/posts/university/ec-250-macroeconomic-analysis/#saving-and-investment-in-a-small-open-economy). The $8,000 figure comes from subtracting rounded up welfare amounts ($3,000) from the $11,150/yr (rounded down to $11,000) purchasing power shortage after cutting taxes. The original $14,750 in loss of purchasing power did not account for any real increase to welfare, which is why I suggest initiating the rebate at a value that is less than expected. The upside to this is that you can introduce new sources of tax revenues progressively rather than all at once. I found out recently right after publishing this article that there is the Canada workers benefit (CWB) which is a paltry $1,633/yr and is phased out by $37,742.
-- Increasing the Canada Child Benefit; An extra $11,150 after cutting taxes is needed for a single person. I did not consider the cost of children which also affects those earning more than $45,012 (i.e. those who earn more than $45,012 after tax can be taken into poverty if they pay more to take care of their children than what they get back from CCB net of the child tax credit). The $10/day daycare program does not adequately address the overarching problem and also uses wage ceilings for daycare workers which results in shortages or waitlists of daycares willing to participate in the program.
+I originally claimed that Ontario's real minimum wage had fallen 33% in eleven years. **I got the grocery calculation wrong.** I counted $15,860 as the annual *increase* in the cost of groceries without establishing what the same food cost in 2014. I withdraw both the 33% claim and the $14,750 annual shortfall I calculated from it.
 
-To make back tax revenues lost, I have a few policies to introduce without increasing taxes for those earning $120k and below. (Which is the minimum income to live good without having a car payment).
+The question that got me into this is still worth asking. If wages went up faster than the cost of necessities, why is it so hard to live on your own? I put the [bills, rents and calculator on LeNerva](https://lenerva.com/canada/working-class-inflation) so you can try your own numbers.
 
-- Since $120k is the sweet spot in Canada (arguably $90k according to the government), that's where I believe any anti-poverty driven tax cut or basic personal amount should no longer reduce taxes. If we want to account for strictly the operational costs of car ownership, then we can target $125k - $130k (bikeshedding). Me saying this does not actually mean I think taxes should not be cut on those earning $120k - $200k, rather those tax cuts should be done after the budget is actually balanced and not before for those currently experiencing poverty and hardships.
-- Increase the capital gains inclusion to 100% for non-primary home real estate sales. Purchasing investment properties for the purpose of leveraged returns since the housing market "only goes up" due to the increase in immigration is simply a horrible misallocation of capital and allows transferring wealth from immigrants and new renters to land lords.
-- Add a per-capita (adults only) levy on municipalities equivalent to the per-capita spent on national defence. This redistributes the tax base from impoverished workers (who probably pay rent to land lords) to property owners who have a vested interest in securing their property from domestic and international threats. Canada spent $37.5B on national defence, so this mechanism will be more than enough.
-- Increase wealth taxes, specifically inheritance taxes above $4,000,000 in distributed wealth. Inheritances tax rates should be as minimal as possible and used as a measure of last resort because it admits that taxes on realized income was too little, and it can also be skirted very easily.
+## What changed after rent and groceries?
 
-Another policy to target that could be looked into is how much can purchasing power be increased by a stronger loonie? Ontario grocery stores regularly has beef from Mexico and Argentina. Would a stronger dollar result in cheaper groceries, or are those prices so high from the cost of CAD-based services itself?
+I want to know what I could rent if I had to move. I used the monthly rents people actually agreed to pay when they signed new leases for bachelor condos in the City of Toronto. The Toronto Regional Real Estate Board recorded 214 such leases through MLS in [Q3 2014](https://trreb.ca/wp-content/files/market-stats/rental-reports/rental_report_Q3-2014.pdf#page=3) and 1,010 in [Q3 2025](https://trreb.ca/wp-content/files/market-stats/rental-reports/rental_report_Q3-2025.pdf#page=3). I used the mean rent in each quarter for twelve months. This sample misses leases signed outside MLS, and the mix of units changes over time.
 
-## Examples of Programs and Benefits
+For this calculation I kept my original take-home pay estimates. They assume 40 hours a week for 52 weeks at the hourly rate in effect at the end of each year. I used 2025 tax brackets as a shortcut for 2014. Treat these as two example paycheques. Actual taxes, hours and benefits will change the result.
 
-- Dental plan ($250)
-- Grocery Rebate ($679)
-- Trillium benefit ($378 + $1,307)
+| One worker living alone | 2014 | 2025 |
+|---|---:|---:|
+| Year-end hourly minimum wage | $11.00 | $17.60 |
+| Estimated annual take-home pay | $20,212 | $30,262 |
+| Monthly rent on a new studio lease | $1,396 | $1,971 |
+| Annual pay left after rent | $3,460 | $6,610 |
+| Monthly groceries, same food | $300.00 | $427.33 |
+| **Monthly balance after both** | **−$11.67** | **$123.51** |
 
-CCB doesn't count here as it applies to people with children and arguably isn't high enough, as I mentioned in [my letter to the National Advisory Council on Poverty](#letter).
+I picked $300 a month as an example for 2014. [Statistics Canada's annual CPI table](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810000501) puts Ontario's index for food purchased from stores at 137.6 in 2014 and 196.0 in 2025 (series v41694219). That's a **42.44%** increase. Multiplying $300 by 196.0 and dividing by 137.6 gives $427.33 a month. I kept the unrounded amounts until the last step.
 
-## Ontario Real Minimum Wage Comparison
+Here's the check I wish I'd done the first time. For a 42.44% increase to cost an extra $15,860 a year, I'd have had to spend about **$37,369** on groceries in 2014. My worker took home $20,212 that year.
 
-Has the post-tax wage of your 2014 position gone up $15,860 (without an increase in yoe)?
+Of the $10,050 increase in annual take-home pay, rent took $6,900 and groceries took another $1,527.91. That left **$1,622.09 more per year** for everything else, before accounting for how much those other bills went up. The worker started out short of money for food and rent alone. An improvement from there can still leave you choosing which bill to pay.
 
-Minimum wage Ontario 2014: $11.00/hr -> $20,212 post-tax (assuming 2025 tax brackets, so possible lower)
-Minimum wage Ontario 2025: $17.60/hr -> $30,262 post-tax
+## What the Market Basket Measure tells us
 
-Groceries alone got $15,860 more expensive for someone with a minimum wage job which only pays $10,050 more in 2025.
+Canada uses the Market Basket Measure (MBM) to set its official poverty line. It puts a local price on food, clothing, shelter, transportation, communications and other necessities. I added [Toronto's MBM history to LeNerva](https://lenerva.com/canada/market-basket-measure?region=Toronto%2C%20Ontario#annual) to see how fast that threshold rose.
 
-Average rent for studio went from $899/mo to $1,644/mo ($10,788 -> $19,728 = +$8,940). I believe average includes rent-controlled units, it's probably worse if we look exclusively at asking rents.
+| Toronto, 2023-base MBM | Family of four per year | One person per year |
+|---|---:|---:|
+| 2014, LeNerva estimate | $48,614.56 | $24,307.28 |
+| 2019, LeNerva estimate | $52,830.67 | $26,415.34 |
+| 2020, published | $53,138 | $26,569 |
+| 2025, published | $62,880 | $31,440 |
 
-Overall, any adult working jobs at the minimum wage job has to make an additional $14,750/yr ($1,229) just to have the same purchasing power / standard of living as a minimum wage worker in 2014! That's a ~33% decrease in real wages.
+[Statistics Canada publishes these thresholds](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1110006601) on the [2023 base back to 2020](https://www150.statcan.gc.ca/n1/daily-quotidien/251107/dq251107f-eng.htm). For earlier years, LeNerva reprices the 2023 components using their CPI series and lines up the estimates with the published 2020 total. I used Statistics Canada's [square-root adjustment](https://www150.statcan.gc.ca/n1/pub/75f0002m/75f0002m2024004-eng.htm) to convert the family threshold to one person. That halves the total. It doesn't tell us what a landlord will charge one person for an apartment.
 
-Working backwards, a minimum wage worker would need to earn $57,100 to provide a worker with $45,012 after taxes. That's $27.45/hr, or 55% higher than what it is today!
+From 2019 to 2025, Toronto's threshold rose **19.02%**. On [LeNerva's fiscal chart](https://lenerva.com/canada/fiscal#fiscal-chart), compounding the annual changes across 65 equally weighted MBM regions gives **19.46%**, against **20.74%** for Canadian headline inflation. The regional calculation gives Toronto and a small community the same weight. Looking only at published Toronto thresholds, the increase from 2020 to 2025 was **18.33%**.
 
-Raising the minimum wage by 55% at once would be **detrimental to small businesses** who already lack the capital for investment in productivity. Arguably the lack of productivity comes from slack of workers due to lack of demand due to loss in purchasing power due to tax creep. It is so significant that margins would get eaten overnight and many businesses would collapse. On one hand this is good, because it does away with teh demand for labour during a period when interest rates were zero. On the other hand, it's bad because it would cause a spike in unemployment and the wage people are willing to work is clearly 55% less than the "new" minimum wage. Therefore, I have a variety of proposals.
+What surprised me most was [how Statistics Canada updates shelter costs](https://www150.statcan.gc.ca/n1/pub/75f0002m/75f0002m2025003-eng.htm). In Ontario, it starts with census rents and uses the province's **all-items CPI** to update shelter between basket revisions. A jump in the rent on a new Toronto lease can therefore look very different from the change in MBM shelter costs.
+
+I had also been asking why the MBM hadn't fallen as wages went up. Higher wages don't make the basket cheaper. They can reduce the share of people whose disposable income falls below its cost. To find out whether poverty fell, I'd need to look at how many households crossed that line, including people who couldn't get 40 hours of work a week.
+
+For one person, Toronto's 2025 threshold works out to **$2,620 a month**. The $1,971 studio would use up three quarters of that, leaving $649 for every other expense. My estimated $30,262 in take-home pay also falls $1,178 short of the annual threshold. That's a rough comparison. An official poverty assessment uses disposable income under the MBM rules, which account for transfers and expenses such as payroll contributions and medical costs.
+
+## What a new lease costs in 2026
+
+[TRREB recorded 1,102 new Toronto studio leases in Q3 2026](https://public.trreb.ca/wp-content/files/market-stats/rental-reports/rental_report_Q3-2026.pdf#page=3). At **$1,935 a month**, rent alone accounts for 67% of my [ELL-LeNerva Working-Class Inflation basket](https://lenerva.com/canada/working-class-inflation#bills).
+
+I used grocery receipts and recurring bills from [my lifestyle basket](https://lenerva.com/canada/lifestyle-inflation), budgeted for the TTC instead of a car and left out bars, vacations and hobbies. I assumed three grocery receipts cover a month of home cooking. Once a week I allowed a $15.81 pickup meal for a day when work leaves too little time to cook. I deducted the cost of the home meal it replaces.
+
+The total is **$2,883.91 a month**, or **$34,606.95 a year**. A person working 40 hours a week for 52 weeks at [Ontario's 2026 minimum wage rates](https://www.ontario.ca/document/your-guide-employment-standards-act-0/minimum-wage) earns $36,790 before deductions. That leaves $2,183.05 for the entire year before income tax, CPP and EI come off the paycheque and any benefits come in. I haven't budgeted for savings or emergencies.
+
+I also used those 2026 spending shares to [compare prices and wages over time](https://lenerva.com/canada/working-class-inflation#history). The last full year of CPI data is 2025. For this comparison I averaged the [hourly minimum wage](https://open.canada.ca/data/en/dataset/390ee890-59bb-4f34-a37c-9732781ef8a0) across all twelve months of each year to account for raises partway through the year.
+
+| Cumulative change through 2025 | Since 2014 | Since 2019 |
+|---|---:|---:|
+| Ontario general minimum wage | 61.87% | 23.57% |
+| Toronto working-class basket | 38.73% | 8.76% |
+| Toronto MBM, estimated starting values | 29.34% | 19.02% |
+| Ontario all-items CPI | 31.53% | 20.44% |
+
+So what happened to real wages? Divide the wage index by the working-class basket index and an hour at minimum wage bought **16.68% more** of this basket in 2025 than in 2014, before taxes and transfers. That's a gain measured against one renter's expenses. The $123.51 figure answers a different question about how much cash that renter had left.
+
+Why did the working-class basket rise so little after 2019? A new studio lease [already cost $1,925 a month in Q3 2019](https://trreb.ca/wp-content/files/market-stats/rental-reports/rental_report_Q3-2019.pdf#page=3). By Q3 2025 it was just $46 higher, even though it had reached [$2,279 in Q3 2023](https://trreb.ca/wp-content/files/market-stats/rental-reports/rental_report_Q3-2023.pdf#page=3). Someone who moved in 2023 had a very different experience from someone who signed in 2025.
+
+## What I'd change
+
+I still want governments to look at how much money a full-time worker gets to keep. I'd start by comparing a higher Canada Workers Benefit with a larger basic personal amount. A refundable benefit can reach a worker who already pays little income tax. I'd also look separately at the Canada Child Benefit and child care costs. A single renter's budget can't tell us what a parent needs.
+
+I previously used the $14,750 figure to argue for a $45,012 take-home income and a $27.45 hourly wage. The corrected calculation gives me no basis for either target. I'd want to see the effect of any proposal on actual paycheques, benefit reductions and the cost to taxpayers before putting a dollar figure on it.
+
+On the revenue side, I'd start by looking at taxing the full capital gain on real estate other than a principal residence. I'd also consider shifting some of the tax burden from workers to property owners through a municipal levy, and an inheritance tax on estates over $4 million as a last resort. Those are my policy preferences. I haven't costed them or shown that they would cover the tax relief.
 
 ## Background
 
-Over a year, ago, on Nov 10, 2025, I wrote an email to the National Advisory Council on Poverty.
+On November 10, 2025, I wrote to the National Advisory Council on Poverty after reading a comment from someone in Halifax who remembered life on minimum wage being easier a decade earlier. I also shared the original argument [on Reddit](https://www.reddit.com/r/CanadianConservative/comments/1oq3j1x/the_real_minimum_wage_is_33_lower_after_11_years/) and [on X](https://x.com/elibroftw/status/1986471103313944700).
 
-I had read a reddit comment complaining about how life in Halifax was way better a decade ago on minimum wage. It prompted me to do some basic math regarding post-tax, post-rent income in 2014 versus 2025. My conclusion was frightening, there was a 33% loss in purchasing power.
+I've kept the correspondence below as a record of what I sent and the response I received. **The 33% loss and related dollar figures in the letter are the errors corrected above.**
 
-When I read the report from the National Advisory Council on Poverty, their solution was to simply raise the minimum wage. There was no effort in understanding how the nominal minimum wage, which tracks inflation, could have "crept" to a point where it wasn't enough. Actually, there was no assumption that the minimum wage actually had higher purchasing power in the past.
-
-The Market Basket Measure (MBM) represents the cost of a specific basket of basic goods and services for basic standard of living: food, clothing, shelter, transportation, and other necessities.
+<details>
+<summary>Read my November 2025 letter and the Council’s reply</summary>
 
 ## Letter
 
@@ -112,25 +148,4 @@ Elijah Lopez
 >
 > _I live, work and play on the traditional unceded territory of the Wolastoqiyik, Mi’kmaq and Peskotomuhkati peoples._
 
-## Explanation for the Loss of Purchasing Power
-
-If minimum wage tracks inflation and the real economy (GDP) has actually grown, how is it possible for the minimum wage purchasing power to decrease by 33%? The answer lies with pandemic spending causing a overheated economy and TFWs and LMIAs being used as a deflationary measure to keep service prices low. Then this "excess" population which wasn't accounted for increased demand without adequate supply in sectors of the economy that cannot be solved by more people (but maybe more capital). Sectors like housing/shelter, groceries, healthcare infrastructure, transportation infrastructure, specialized/regulated labour. Thus we got inflation in private markets such as housing/shelter & groceries, and shortages in public markets such as healthcare (hospitals, workers). Regarding regulated labour, the list of jobs that temporary workers (e.g. post-grad students) can do is very limited (but permanent residents can do):
-
-- sex-trade-related business (which is completely unregulated; foreigners coming to Canada on tourist visas to work as prostitutes, rampant human trafficking of sometimes underage girls)
-- public service & intelligence
-- Canadian Armed Forces
-
-The barrier to entry is high for specialized jobs that require degrees due to the significant cost of tuition for international students.
-
-- P. Engineering
-- Law
-- Healthcare
-- Trades
-
-The Bank of Canada, instead of tracking what inflation would've been without this deflationary input, raised rates to tackle measurable inflation and although it lowered them fast as well, it caused Canada and its provinces to have entirely interest expense driven deficits.
-
-There was never really a labour shortage of restaurant workers. Inflation was artificially suppressed in 2022-2023 by the use of TFWs claiming "labour shortage." Canada has some of the lowest restaurant dine-in and takeout prices, even though Canadians think it's expensive. Not bringing in TFWs would've rightly caused labour costs to skyrocket ~55%, which would've resulted in massive inflation in the service industry. This would've made its way in the inflation measures and explained why Canadians are currently experiencing a cost of living crisis but not as much in 2022-2023 when inflation was supposed to have skyrocketed, which would've also caused nominal wages to rise.
-
-## Thanks for Reading
-
-A lot of my drafts reference my notes which I don't always publish due to the immense effort needed to copy edit and polish. I forgot to publish this note on my blog although last year I posted the ([abridged version on reddit](https://www.reddit.com/r/CanadianConservative/comments/1oq3j1x/the_real_minimum_wage_is_33_lower_after_11_years/)) and a [succinct tweet](https://x.com/elibroftw/status/1986471103313944700s).
+</details>
